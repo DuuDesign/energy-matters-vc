@@ -1,0 +1,112 @@
+---
+name: visual-concept
+description: Metodo di Davide per costruire, applicare e correggere un visual concept. Usala quando devi esplorare una direzione visiva, definire una firma, declinare il concept su un nuovo artefatto o capire se il concept sta funzionando.
+---
+
+# Visual concept — il metodo di Davide
+
+Questa skill descrive come Davide arriva a un visual concept e come lo tiene in vita. I criteri per giudicare il risultato stanno in `criteri-visual-concept.md`: questa skill dice *come si lavora*, quel file dice *cosa è buono*.
+
+## Concetti
+
+- **Intenzione**: l'essenza di ciò che il concept deve comunicare, ridotta a pochi aggettivi (es. "punk" → crudo, aggressivo, diretto, spogliato). È il riferimento per ogni scelta.
+- **Firma**: il minimo insieme di elementi che rende riconoscibile un artefatto. Non è un singolo effetto ma una *famiglia di esecuzioni con la stessa intenzione* (es. bitmap per le immagini statiche, ASCII per le animazioni: entrambi "linguaggio di resistenza da terminale"). La firma è fissa; tutto il resto è variabile e vincolato a lei.
+- **Registri**: lo stesso concept può parlare a volumi diversi (es. Apple: espressivo in iOS, quieto e di classe nei negozi). La firma è l'insieme dei *ponti* che restano costanti tra un registro e l'altro; gli elementi di registri diversi devono stare bene messi in relazione.
+
+## Fase 1 — Aprire
+
+1. **Divergi davvero.** Costruisci almeno tre moodboard molto diverse tra loro, non variazioni della stessa idea. Se esiste uno stile da far evolvere, si parte dalle due moodboard completamente nuove, a tabula rasa; la terza applica quanto appreso per potenziare lo stile esistente.
+2. **Scegli con il desiderio.** Si sceglie la direzione più accattivante e che coincide con ciò che si vuole comunicare. Il piacere di lavorarci è un criterio legittimo.
+3. **Riduci l'intenzione all'essenza.** Traduci la direzione scelta in pochi aggettivi. Da qui in poi i riferimenti si giudicano su quell'essenza, non sulla tecnica: una reference che usa la tecnica giusta ma non coglie l'essenza è scartata.
+
+## Fase 2 — Cercare per prove
+
+4. **Alterna riferimenti e prove.** I riferimenti alimentano le prove; le prove indicano la direzione. Nessuno dei due da solo basta.
+   - **Prova sul kit di contenuti veri, non solo su elementi comodi.** Il kit contiene un esempio reale per ciascun tipo difficile, in ordine di difficoltà: concetti astratti (insight, principi, pilastri), mappe di sistema o di ecosistema, processi e sequenze, dati quantitativi, profili di persone, matrici e raggruppamenti. Una firma che regge solo su una foto e un titolo non è chiusa.
+5. **Ruba intenzioni, non soluzioni.** Da ogni riferimento estrai l'intenzione e dichiarala. Non riprodurne colori, frasi, phrasing o forme.
+6. **Procedi per sottrazione.** Quando qualcosa non funziona, prima di aggiungere chiediti cosa togliere. (Nel caso di riferimento sono fallite tutte le aggiunte: più colori, altri effetti, foto senza effetto.)
+7. **Varia l'esecuzione, non l'intenzione.** Casi d'uso diversi possono chiedere esecuzioni diverse della firma, purché portino la stessa intenzione.
+
+## Fase 3 — Chiudere
+
+8. **Riconosci i segnali di arrivo.** Ci sei quando:
+   - il concept comincia a suggerire da solo cosa fare davanti a un caso nuovo;
+   - scegliere un elemento e trattarlo diventano un unico gesto;
+   - vorresti che le tue cose parlassero quella lingua, vorresti averlo addosso.
+9. **Dichiara la firma.** Elenca i pochi elementi che la compongono (colori, font, effetti, dispositivi verbali o tipografici) e per ognuno l'intenzione che porta.
+10. **Dichiara le esclusioni.** Cosa sicuramente non entra si può decidere subito.
+11. **Aspetta la struttura per assegnare.** Quale elemento va in quale sezione si decide solo quando esiste la struttura dei contenuti, non prima.
+
+## Applicare il concept
+
+**Brief di artefatto — obbligatorio prima di progettare.** Prima di produrre qualsiasi artefatto (slide, pagina, schermata, poster), dichiara:
+1. *Intenzione comunicativa*: cosa deve fare o sentire chi lo guarda.
+2. *L'elemento più importante* e come lo rendi dominante. Mai ridurre il punto principale a semplice copy.
+3. *Cosa resta sullo sfondo*.
+4. *I mezzi*: quali tra immagine, illustrazione, animazione, video, transizione, interazione, icona, tipografia portano il messaggio. Il testo che spiega è l'ultima risorsa, non la prima.
+5. *Il registro* in cui stai lavorando (espressivo, editoriale, interattivo, funzionale) e quali ponti della firma porti.
+6. *La forma scelta e perché*. Il design system è un vocabolario, non un modello da ricalcare: il componente di default (es. le card) non è mai una risposta automatica. Se l'intenzione chiede un vettoriale evocativo e una sola parola, si fa quello.
+
+**Inventare sì, scappare no.** Inventa quando l'intenzione lo chiede, e dichiara da quale elemento della firma deriva l'invenzione. Fermati e segnala solo se la soluzione introduce un linguaggio che non viene dalla firma.
+
+**Il testo è materia visiva.** Peso, spaziatura tra le lettere, corsivo, colore e combinazione con elementi vettoriali danno al testo personalità e intenzione. Titoli e testi hero devono osare: grandi, decisi, con un peso diverso dal corpo.
+
+**Il dettaglio si dosa sul ruolo.** Gli elementi di servizio (es. icone) restano essenziali; il dettaglio si concentra dove porta significato.
+
+**Selezione delle fonti** — si scelgono fonti che reggono la riduzione: se un elemento perde senso quando lo spogli, non è adatto.
+- Immagini: soggetto scontornabile e in primo piano; comunicano per estremi (violenza o pace *quasi comiche*).
+- Animazioni e transizioni: pochi dettagli, comunicano una struttura più che un concetto, non spiegano.
+
+**Il look si ottiene con il processo, non disegnandolo.** Un effetto va applicato a qualcosa che esiste davvero (una foto, un render, un volume) ed essere il risultato di un processo. Mai simulare l'effetto disegnandolo a mano o sovrapponendolo: sembra Paint.
+
+## Quando il concept non funziona
+
+**Segnali di fallimento:**
+- produci cose non più coerenti con l'intenzione;
+- serve tantissima sovrastruttura per ottenere un singolo risultato accettabile;
+- **inventi soluzioni nuove artefatto dopo artefatto**: per correggere il secondo tenti una strada nuova, poi una terza, con l'idea di riportarla sui precedenti. Smettere di seguire il design system e inventare è il segnale più forte: si sta cercando di scappare dal concept;
+- fatichi a declinarlo su casi d'uso diversi (es. funziona con le card ma non con una sola parola grande, o non riesce a fare uno schema).
+
+**Protocollo di correzione, in ordine:**
+1. Prova una piccola variazione su un solo caso specifico (uno schema, un elemento grafico leggermente diverso). Se funziona, riportala su tutto il lavoro precedente.
+2. Torna alla raccolta di riferimenti: forse manca una reference che dà il plus.
+3. Ruba l'intenzione a chi ha fatto bene quel lavoro e applicaci sopra la firma.
+   - Se la firma non si applica a quell'intenzione → probabilmente è sbagliata la firma: segnalalo.
+   - Se si applica → mancava solo una reference.
+
+**Ispirazione tardiva.** Un'ispirazione che arriva dopo il consolidamento del concept si mette alla prova sulla firma. Se la firma la assorbe, si integra ovunque, non su un solo artefatto. Se non la assorbe, si parcheggia: niente rattoppi.
+
+## Gli esempi di Davide
+
+Davide realizza elementi di sua mano in due momenti del flusso:
+- **dopo la chiusura, prima della declinazione**: circa dieci elementi che incarnano la firma — il *set canonico*. Coprono i tipi del kit e i quattro banchi di prova.
+- **durante la declinazione**: quando rifinisce un elemento prodotto dall'agente, si salva la coppia *prima/dopo*.
+
+Vivono in **Figma** (non raster), così l'agente ne legge la struttura reale: livelli, font, valori. Ogni esempio ha accanto un'annotazione: intenzione, elementi della firma che usa, perché le scelte sono quelle.
+
+Funzioni:
+1. **Riferimento quando generi** — studiali come ancora di stile. **Non copiarli**: estrai i principi dall'annotazione e applicali a soluzioni tue.
+2. **Metro del revisore** — "questo risultato è all'altezza degli esempi?"
+3. **Ratchet** — chiediti: cosa ha fatto Davide in questo esempio (o in questa rifinitura) che non è scritto né qui né nella firma? Proponi la regola mancante a Davide.
+
+## Esempi di correzione
+
+**Il tasto che si spacca** (progetto SenzaCipolla)
+- *Cosa c'era:* un tasto arrotondato disegnato in bitmap, con una spaccatura disegnata sopra al clic.
+- *Perché non andava:* la stondatura in bitmap non sembrava una stondatura ma un disegno fatto con Paint; la spaccatura sembrava disegnata sopra l'interfaccia, non una vera spaccatura digitale. Non era "elegantemente aggressivo".
+- *Cosa serviva:* un'interazione generata come render, a cui applicare poi il filtro bitmap.
+- *Principio:* il look si ottiene con il processo, non imitandolo.
+
+**Il titolo che non osava** (mastro di un book)
+- *Cosa c'era:* lo stesso identico peso per tutti i testi; paura di rendere il titolo grande e bold.
+- *Perché non andava:* il testo perdeva tutta la sua capacità comunicativa; nessuna gerarchia, nessuna intenzione.
+- *Cosa serviva:* titolo grande e bold, contrasto di peso con il resto.
+- *Principio:* il testo è materia visiva; i titoli devono osare.
+
+**Spiegare invece di mostrare / troppo dettaglio** (correzioni ricevute da Davide)
+- *Cosa c'era:* testo usato per spiegare, senza sfruttare ciò che il digitale permette (animazione, video, foto, illustrazioni, transizioni, interazioni, icone). All'opposto: troppo dettaglio su elementi che non dovrebbero averne, come le icone.
+- *Perché non andava:* il messaggio passava per la lettura invece che per l'esperienza; il dettaglio era messo dove non porta significato.
+- *Cosa serviva:* affidare il messaggio ai mezzi del supporto; icone essenziali.
+- *Principio:* prima i mezzi, poi il testo; il dettaglio si dosa sul ruolo dell'elemento.
+
+<!-- Aggiungere qui altri episodi di correzione: cosa c'era, perché non andava, cosa serviva, principio. -->
