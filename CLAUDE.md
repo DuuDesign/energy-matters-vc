@@ -44,3 +44,4 @@ Banchi di prova fissi: out of home · slides · spazio digitale · strumento fun
 
 ## Stato
 Leggi `STATO.md` all'inizio di ogni sessione; aggiornalo alla fine.
+In questo repository fai commit e push direttamente su main.
