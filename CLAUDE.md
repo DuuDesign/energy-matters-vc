@@ -27,7 +27,7 @@ La fase corrente è scritta in `STATO.md`.
 - **Dalle prove in poi:** `contesto/tema.md` e `contesto/kit/`.
 - **Declinare:** + vocabolario dei tipi di pagina e di blocco (da definire con Edoardo).
 - **Applicare al book:** contenuti dalla struttura di Edoardo.
-- **Valutare:** `criteri-visual-concept.md`.
+- **Quando valuti, in qualsiasi fase:** `criteri-visual-concept.md`.
 - **Pubblico e supporti:** `contesto/pubblico-supporti.md`.
 - **Ruoli, deleghe, ambienti:** `docs/ruoli-e-ambienti.md`.
 
