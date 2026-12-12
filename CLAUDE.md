@@ -47,3 +47,4 @@ Banchi di prova fissi: out of home · slides · spazio digitale · strumento fun
 ## Stato
 Leggi `STATO.md` all'inizio di ogni sessione; aggiornalo alla fine con `/chiudi`.
 In questo repository fai commit e push direttamente su `main`.
+Log: traccia automatica in log/traccia.log; a fine sessione /chiudi aggiunge una voce in log/diario.md.
