@@ -115,4 +115,10 @@ Funzioni:
 - *Cosa serviva:* affidare il messaggio ai mezzi del supporto; icone essenziali.
 - *Principio:* prima i mezzi, poi il testo; il dettaglio si dosa sul ruolo dell'elemento.
 
+**Il giro che illustrava il brief** (giro 02 di `/esplora`, Energy Matters)
+- *Cosa c'era:* un brief solo a parole (effetto farfalla, propagazione di un gesto, conduzione, la persona al centro), cercato con quelle stesse parole. Ne sono uscite 16 immagini dominate da mani, candele, un direttore d'orchestra, corpi in installazioni di luce; poca grafica, poca tipografia, quasi niente interfacce e motion.
+- *Perché non andava:* le immagini illustravano le parole del brief invece di far sentire il sentimento: gesto → mani, condurre → direttore, trasmettere → candela. Il vincolo "la persona al centro" era diventato un soggetto da fotografare. Un giro fatto di foto e installazioni non dice nulla su come comunicare un progetto di design.
+- *Cosa serviva:* prima di cercare, chiedere a Davide se ha un'immagine mentale; tradurre sentimento e immagine in qualità visive e sensibili (luce, movimento, ritmo, materia, scala, relazione tra gli elementi) e farle approvare come chiavi di ricerca; scartare le immagini didascaliche; tenere almeno metà del giro su artefatti di comunicazione e design (grafica e poster, tipografia, interfacce e digitale, motion e interazione).
+- *Principio:* si cerca per qualità sensibili, non per parole. Se un'immagine si spiega con una parola del brief, è didascalica.
+
 <!-- Aggiungere qui altri episodi di correzione: cosa c'era, perché non andava, cosa serviva, principio. -->

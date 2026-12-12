@@ -12,3 +12,12 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
   - *File toccati:* `.claude/commands/esplora.md`, `.claude/agents/esploratore.md`, `docs/ruoli-e-ambienti.md`, `CLAUDE.md`, `.gitignore`.
 - **Limiti:** la soglia di bassa risoluzione (circa 1000 px sul lato lungo) l'ho scelta io: da confermare. `.claude/settings.local.json` tiene ancora il percorso completo come cartella aggiuntiva, perché serve ai permessi; non è versionato.
 - **Candidati ratchet:** nessuno oltre quelli applicati.
+
+## 2026-12-12 — aprire — correzione di /esplora dopo il giro 02
+- **Fatto:** correzione dell'harness su indicazione di Davide, dopo il giro 02 (16 immagini, sezione "Giro 02" in Figma).
+- **Correzioni di Davide — secondo ratchet della prova sul campo:**
+  - *Cosa non andava:* brief solo a parole cercato con quelle stesse parole; immagini didascaliche (gesto → mani, condurre → direttore, trasmettere → candela); il vincolo "la persona al centro" trattato come soggetto; quasi solo foto e installazioni, poca grafica e tipografia, quasi niente interfacce e motion.
+  - *Cosa ha voluto:* (1) traduzione prima della ricerca: se mancano immagini, chiedere "Hai un'immagine mentale, anche approssimativa?", tradurre sentimento e immagine in qualità visive e sensibili, mostrarle in 3–5 righe come chiavi di ricerca e partire solo dopo l'ok; mai cercare con le parole del brief; le chiavi non sono intenzioni. (2) Test anti-didascalico: se un'immagine si spiega con una parola del brief, si scarta. (3) Nel brief si distinguono cosa far sentire, cosa evitare e immagine mentale; i vincoli di senso orientano, non diventano soggetti. (4) Almeno metà di ogni giro sono artefatti di comunicazione e design (grafica e poster, tipografia, interfacce e digitale, motion e interazione), almeno due per tipo.
+  - *File toccati:* `.claude/commands/esplora.md`, `.claude/agents/esploratore.md`, `.claude/skills/visual-concept/SKILL.md` (episodio "Il giro che illustrava il brief").
+- **Limiti:** tenute e scarti del giro 02 non ancora indicati da Davide in `esplorazione.md`.
+- **Candidati ratchet:** nessuno oltre quelli applicati.
