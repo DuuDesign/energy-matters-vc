@@ -23,19 +23,23 @@ Questa skill descrive come Davide arriva a un visual concept e come lo tiene in 
 
 4. **Alterna riferimenti e prove.** I riferimenti alimentano le prove; le prove indicano la direzione. Nessuno dei due da solo basta.
    - **Prova sul kit di contenuti veri, non solo su elementi comodi.** Il kit contiene un esempio reale per ciascun tipo difficile, in ordine di difficoltà: concetti astratti (insight, principi, pilastri), mappe di sistema o di ecosistema, processi e sequenze, dati quantitativi, profili di persone, matrici e raggruppamenti. Una firma che regge solo su una foto e un titolo non è chiusa.
-5. **Ruba intenzioni, non soluzioni.** Da ogni riferimento estrai l'intenzione e dichiarala. Non riprodurne colori, frasi, phrasing o forme.
+5. **Ruba intenzioni, non soluzioni.** Da ogni riferimento estrai l'intenzione e dichiarala. Imitare per capire è lecito, imitare per consegnare no:
+   - *moodboard:* i riferimenti si raccolgono e si presentano così come sono;
+   - *prove:* si può imitare un riferimento o simulare un effetto per verificare se un'intenzione funziona, dichiarandolo come studio;
+   - *firma, declinazioni, book:* mai una forma copiata (colori, frasi, phrasing, soluzioni) e l'effetto è sempre generato dal processo.
 6. **Procedi per sottrazione.** Quando qualcosa non funziona, prima di aggiungere chiediti cosa togliere. (Nel caso di riferimento sono fallite tutte le aggiunte: più colori, altri effetti, foto senza effetto.)
 7. **Varia l'esecuzione, non l'intenzione.** Casi d'uso diversi possono chiedere esecuzioni diverse della firma, purché portino la stessa intenzione.
+8. **Consolidamento stilistico.** Quando Davide lo chiede, prendi l'artefatto specifico che indica come primo benchmark e applicagli in modo completo lo stile emerso dalle prove. È il primo test di tenuta prima della chiusura: dichiara il brief di artefatto, poi riporta cosa dello stile ha retto, cosa ha ceduto e dove hai dovuto inventare. Il benchmark lo sceglie sempre Davide. (Comando `/consolida`, con Opus.)
 
 ## Fase 3 — Chiudere
 
-8. **Riconosci i segnali di arrivo.** Ci sei quando:
+9. **Riconosci i segnali di arrivo.** Ci sei quando:
    - il concept comincia a suggerire da solo cosa fare davanti a un caso nuovo;
    - scegliere un elemento e trattarlo diventano un unico gesto;
    - vorresti che le tue cose parlassero quella lingua, vorresti averlo addosso.
-9. **Dichiara la firma.** Elenca i pochi elementi che la compongono (colori, font, effetti, dispositivi verbali o tipografici) e per ognuno l'intenzione che porta.
-10. **Dichiara le esclusioni.** Cosa sicuramente non entra si può decidere subito.
-11. **Aspetta la struttura per assegnare.** Quale elemento va in quale sezione si decide solo quando esiste la struttura dei contenuti, non prima.
+10. **Dichiara la firma.** Elenca i pochi elementi che la compongono (colori, font, effetti, dispositivi verbali o tipografici) e per ognuno l'intenzione che porta.
+11. **Dichiara le esclusioni.** Cosa sicuramente non entra si può decidere subito.
+12. **Aspetta la struttura per assegnare.** Quale elemento va in quale sezione si decide solo quando esiste la struttura dei contenuti, non prima.
 
 ## Applicare il concept
 
@@ -57,7 +61,7 @@ Questa skill descrive come Davide arriva a un visual concept e come lo tiene in 
 - Immagini: soggetto scontornabile e in primo piano; comunicano per estremi (violenza o pace *quasi comiche*).
 - Animazioni e transizioni: pochi dettagli, comunicano una struttura più che un concetto, non spiegano.
 
-**Il look si ottiene con il processo, non disegnandolo.** Un effetto va applicato a qualcosa che esiste davvero (una foto, un render, un volume) ed essere il risultato di un processo. Mai simulare l'effetto disegnandolo a mano o sovrapponendolo: sembra Paint.
+**Il look si ottiene con il processo, non disegnandolo** (negli elementi definitivi; negli studi delle prove la simulazione è ammessa, dichiarata). Un effetto va applicato a qualcosa che esiste davvero (una foto, un render, un volume) ed essere il risultato di un processo. Mai simulare l'effetto disegnandolo a mano o sovrapponendolo: sembra Paint.
 
 ## Quando il concept non funziona
 

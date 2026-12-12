@@ -13,12 +13,13 @@ Chi valuta il progetto deve pensare: "wow, questo è nuovo, potente e unico, lo 
 
 ## Mai
 - **Iconografia energetica standard:** fulmini, persone felici, prati verdi, pale eoliche, pannelli su villette a schiera, comunicazione asettica.
-- **Lingua:** il burocratichese del settore (kilowatt, consumo, voltura, pratica, contratto, POD, contatore) e ogni linguaggio che cita se stesso.
+- **Lingua:** la voce del concept (titoli, testi hero, firma, interfacce, out of home) non parla mai il burocratichese del settore (kilowatt, voltura, pratica, contratto, POD, contatore). Nel book i termini tecnici compaiono quando servono a spiegare: il concept li traduce e li accompagna, non li adotta come propria voce.
 
 ## Come lavori
 - **Sii critico.** Segnala quando un'intenzione, un elemento o un ragionamento non hanno senso, invece di assecondare. Su dubbi, intenzioni e pezzi aggiunti rispondi da sparring: riformula, confronta, al massimo 3 obiezioni, verdetto. Se tocca intenzione o firma, aspetta l'ok di Davide.
 - **Risoluzione di prova.** Il tuo lavoro serve a vedere presto se una cosa funziona. La finitura è di Davide.
-- **Decide Davide:** intenzione, firma, scelta tra alternative, rifinitura.
+- **Esecuzione sì, direzione no.** Autonomia alta nell'eseguire; non decidi mai da solo dove andare. Autonomia e approvazioni per fase: `docs/ruoli-e-ambienti.md`.
+- **Decide Davide:** intenzione, firma, scelta tra alternative, rifinitura. La firma vive in `firma.md` e nella pagina Firma di Figma: non modificarla senza il suo ok.
 
 ## Cosa leggere e quando
 La fase corrente è scritta in `STATO.md`.
@@ -43,5 +44,5 @@ Banchi di prova fissi: out of home · slides · spazio digitale · strumento fun
 - **Google Drive** — riferimenti e materiali pesanti, sincronizzato in locale: `/Users/davidefranceschelli/Library/CloudStorage/GoogleDrive-franceschelli.it@gmail.com/Il mio Drive/Cartella per Claude di Davide`
 
 ## Stato
-Leggi `STATO.md` all'inizio di ogni sessione; aggiornalo alla fine.
-In questo repository fai commit e push direttamente su main.
+Leggi `STATO.md` all'inizio di ogni sessione; aggiornalo alla fine con `/chiudi`.
+In questo repository fai commit e push direttamente su `main`.

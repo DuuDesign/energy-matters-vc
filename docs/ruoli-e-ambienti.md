@@ -68,6 +68,68 @@ Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entramb
 | 6. Tenere in vita | generatore (prova l'ispirazione tardiva sulla firma); artigiano (la integra ovunque) | propone l'ispirazione |
 | Test con persone | — | sempre Davide |
 
+## Autonomia e approvazioni
+
+**Principio:** autonomia alta nell'esecuzione, bassa nella direzione. L'agente non decide mai da solo *dove* andare: la direzione la dà Davide.
+
+| Fase | Autonomia | Si ferma e aspetta Davide quando… |
+|---|---|---|
+| Aprire | alta su ricerca, raccolta e presentazione, seguendo le regole in modo chiaro e diretto; bassa sulla decisione | finisce un giro di esplorazione: Davide sceglie e guida il successivo |
+| Cercare per prove | media: genera solo quando Davide lo chiede, secondo le sue direttive | ha pronte le varianti richieste |
+| Chiudere | bassa: propone ed esegue test | la firma è da decidere |
+| Declinare | alta sulla varietà dei componenti; bassa sulla direzione (es. non decide da solo per quale interfaccia realizzare componenti: glielo dice Davide) | ha un lotto pronto per la rifinitura |
+| Applicare al book | alta, ma solo dopo tre doppie pagine pilota — una per concetto astratto, mappa di sistema, processo — superate dal revisore e approvate da Davide | un capitolo è pronto, o mancano contenuti |
+| Tenere in vita | media | l'ispirazione va integrata ovunque |
+
+**Regole trasversali**
+- *Correzioni a cascata:* Davide approva la modifica su un caso; poi l'agente la riporta ovunque da solo.
+- *Revisione:* le voci [A] della rubrica le chiude il revisore; le voci [D] arrivano sempre a Davide.
+- *Non si ferma mai per:* organizzare file, fare commit, eseguire test, generare varianti richieste.
+- *Si ferma sempre:* prima di toccare intenzione o firma, e prima di una consegna o di un'esportazione per la stampa.
+- *Dimensione dei lotti:* decisa caso per caso da Davide; se non la specifica, 6 alternative.
+
+## Modelli, impegno e consumo (piano Pro)
+
+Si cambiano con `/model` e `/effort` all'inizio della sessione.
+
+| Dove | Modello | Impegno |
+|---|---|---|
+| Sessioni di apertura e chiusura | Opus | `high` (`ultrathink` nel messaggio per un singolo passaggio decisivo) |
+| Consolidamento stilistico (`/consolida`) | Opus | `xhigh` — impostato dal comando |
+| Sessioni di prove, declinazione e book | Sonnet | `medium` |
+| Esploratore (subagent) | Sonnet | `medium` |
+| Revisore (subagent) | Sonnet | `high` |
+| Revisione finale prima della consegna | Opus | `high` |
+
+Abitudini: `/clear` tra un compito e l'altro; `STATO.md` per ripartire; `xhigh` solo dove indicato, perché consuma molto.
+
+## Comandi
+
+- `/sparring` — forza la risposta da sparring su ciò che Davide propone
+- `/varianti` — genera varianti (6 di default) sulla direttiva data
+- `/cascata` — riporta ovunque una correzione approvata su un caso
+- `/consolida` — consolidamento stilistico su un benchmark scelto da Davide (Opus, `xhigh`)
+- `/chiudi` — aggiorna `STATO.md`, fa commit e push, ricorda `/clear`
+- `/revisione` — arriva con il revisore (Tappa 5)
+- `/esplora` — arriva con il brief di esplorazione
+
+## Divieti e protezioni
+
+Diventa hook o permesso solo ciò che si può verificare meccanicamente e non deve mai saltare. Ciò che richiede giudizio resta istruzione: se ne occupano sparring e revisore.
+
+| Divieto | Livello |
+|---|---|
+| Iconografia energetica standard | istruzione |
+| Burocratichese come voce del concept (nel book i termini tecnici si usano per spiegare) | istruzione |
+| Leggere `contesto/tema.md` e `contesto/kit/` nella prima fase | **hook di blocco**: controlla la fase in `STATO.md` prima di ogni lettura |
+| Modificare `firma.md` senza l'ok di Davide | **permesso `ask`**: ogni modifica chiede conferma a Davide |
+| Cancellare file o elementi (si sposta in Archivio) | **permesso**: vietato |
+| Copiare forme nella firma, nelle declinazioni e nel book (negli studi delle prove è lecito, dichiarato) | istruzione |
+| Simulare un effetto negli elementi definitivi (negli studi delle prove è lecito, dichiarato) | istruzione |
+| Inventare un linguaggio che non deriva dalla firma | istruzione |
+| Decidere la direzione da solo | istruzione |
+| Consegna o esportazione per la stampa senza ok | istruzione |
+
 ## Ambienti
 
 Ogni tipo di oggetto ha una sola fonte di verità; gli altri ambienti leggono o producono lì, senza copie proprie.
