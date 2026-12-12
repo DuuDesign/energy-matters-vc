@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giro 02 — prove generate</title>
+<style>
+  :root { --ink:#141414; --paper:#EFECE6; --mute:#77736b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font: 15px/1.45 ui-sans-serif, -apple-system, "Helvetica Neue", sans-serif; padding: 48px 40px 80px; }
+  header { max-width: 1180px; margin: 0 auto 48px; display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: end; }
+  h1 { font-size: 64px; line-height: .95; letter-spacing: -.03em; font-weight: 800; }
+  h1 span { display:block; font-weight: 300; font-size: 22px; letter-spacing: 0; margin-top: 14px; color: var(--mute); }
+  .chiavi { font-size: 14px; }
+  .chiavi b { display:block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin-bottom: 8px; font-weight: 600; }
+  .chiavi li { list-style: none; padding: 6px 0; border-top: 1px solid #d8d3ca; }
+  .grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 56px 40px; }
+  .gruppo { grid-column: 1 / -1; font-size: 11px; letter-spacing: .14em; color: var(--mute); border-top: 1px solid #cfc9bf; padding-top: 10px; margin-bottom: -36px; font-weight: 600; }
+  figure canvas { width: 100%; display: block; aspect-ratio: 4 / 5; cursor: crosshair; border-radius: 2px; }
+  figure.wide { grid-column: 1 / -1; }
+  figure.wide canvas { aspect-ratio: 16 / 6; cursor: pointer; }
+  figcaption { display: grid; grid-template-columns: 44px 1fr; gap: 12px; margin-top: 12px; font-size: 13px; }
+  figcaption em { font-style: normal; font-weight: 700; }
+  figcaption small { display:block; color: var(--mute); font-size: 12px; margin-top: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Giro 02<span>prove generate, senza riferimenti — risoluzione di prova</span></h1>
+  <ul class="chiavi">
+    <b>Qualità sensibili usate come chiavi</b>
+    <li>La luce si riceve e si restituisce: ogni elemento si accende da un altro e ne accende altri.</li>
+    <li>Ciò che si accende assomiglia a ciò che l'ha acceso: stesso gesto, stesso ritmo, mai identico.</li>
+    <li>Propagazione con cadenza e direzione leggibile: si vede sempre da dove parte, niente esplosioni.</li>
+    <li>Scala che cresce: l'origine è piccola, l'effetto si allarga mentre viaggia.</li>
+    <li>Il gesto è uno solo, semplice, e chi lo fa ne dosa la portata.</li>
+  </ul>
+</header>
+
+<main class="grid">
+  <div class="gruppo">A</div>
+  <figure><canvas id="a1"></canvas>
+    <figcaption><em>A1</em><div>Campo di punti con ritmi propri; un punto impone il suo battito ai vicini, ad anelli, fino a far pulsare il campo insieme.<small>clic: nuovo battito da quel punto (il più recente prevale)</small></div></figcaption>
+  </figure>
+  <figure><canvas id="a2"></canvas>
+    <figcaption><em>A2</em><div>Fila di capsule su carta; una perla di luce sale e scende, la capsula accanto ripete lo stesso gesto, un poco più ampio.<small>clic su una capsula: il gesto parte da lì</small></div></figcaption>
+  </figure>
+
+  <div class="gruppo">B</div>
+  <figure><canvas id="b1"></canvas>
+    <figcaption><em>B1</em><div>Un filo di luce traccia una curva; lungo il percorso ne nascono altri che ripetono la stessa curva, affiancati, fino a un fascio.<small>clic: nuovo filo da quel punto</small></div></figcaption>
+  </figure>
+  <figure><canvas id="b2"></canvas>
+    <figcaption><em>B2</em><div>Retino su blu oltremare; da un punto minimo i punti si accendono ad anelli e crescono di diametro con la distanza, fino a fondersi.<small>clic: nuova origine</small></div></figcaption>
+  </figure>
+
+  <div class="gruppo">C</div>
+  <figure><canvas id="c1"></canvas>
+    <figcaption><em>C1</em><div>Blocco di lettere su carta; una lettera si accende e la luce salta, per distanza, a tutte le lettere uguali. Ogni accensione lascia una traccia.<small>clic su una lettera</small></div></figcaption>
+  </figure>
+  <figure><canvas id="c2"></canvas>
+    <figcaption><em>C2</em><div>Una parola-luce scorre in alto; ogni riga sotto ne riprende il passo con un ritardo, finché il blocco intero si muove allo stesso tempo.<small>clic: riparte dalla riga cliccata</small></div></figcaption>
+  </figure>
+
+  <div class="gruppo">D</div>
+  <figure class="wide"><canvas id="d1"></canvas>
+    <figcaption><em>D1</em><div>Un solo comando circolare: tenendo premuto si carica, rilasciando la luce passa ai cerchi uguali in fila, tanti quanti il gesto ha caricato. Ogni passaggio resta e si somma.<small>tieni premuto sul canvas (o la barra spaziatrice), poi rilascia</small></div></figcaption>
+  </figure>
+</main>
+
+<script>
+// ---------- utilità ----------
+const TAU = Math.PI * 2;
+function setup(id) {
+  const c = document.getElementById(id);
+  const ctx = c.getContext('2d');
+  const s = { c, ctx, w: 0, h: 0 };
+  function fit() {
+    const r = c.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
+    c.width = Math.round(r.width * d); c.height = Math.round(r.height * d);
+    ctx.setTransform(d, 0, 0, d, 0, 0); s.w = r.width; s.h = r.height;
+    s.onfit && s.onfit();
+  }
+  s.fit = fit; window.addEventListener('resize', fit);
+  return s;
+}
+function pos(e, c) { const r = c.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+const sprites = {};
+function glow(color) { // sprite radiale riusabile
+  if (sprites[color]) return sprites[color];
+  const g = document.createElement('canvas'); g.width = g.height = 128;
+  const x = g.getContext('2d'), gr = x.createRadialGradient(64,64,0,64,64,64);
+  gr.addColorStop(0, color); gr.addColorStop(.18, color.replace(/[\d.]+\)$/,'0.55)'));
+  gr.addColorStop(.5, color.replace(/[\d.]+\)$/,'0.10)')); gr.addColorStop(1, color.replace(/[\d.]+\)$/,'0)'));
+  x.fillStyle = gr; x.fillRect(0,0,128,128); return sprites[color] = g;
+}
+function rnd(seed) { let s = seed >>> 0 || 1; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+const ease = t => t < 0 ? 0 : t > 1 ? 1 : 1 - Math.pow(1 - t, 3);
+
+// ---------- A1 · sincronia ----------
+(() => {
+  const S = setup('a1'); let dots = [], seed = 0, lastClick = -1e9, sp = 0;
+  S.onfit = () => {
+    const cols = 12; sp = S.w / cols; const rows = Math.floor(S.h / sp); dots = [];
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++)
+      dots.push({ x: (i + .5) * sp, y: (j + .5) * sp + (S.h - rows * sp) / 2, ph: Math.random(), f: .35 + Math.random() * .5, s: 0, a: 0, born: -1 });
+  };
+  S.fit();
+  function wake(d, now) {
+    seed++; d.s = seed; d.f = .8 + Math.random() * .25; d.ph = .93; d.born = now;
+  }
+  S.c.addEventListener('click', e => {
+    const p = pos(e, S.c); let best = dots[0], bd = 1e9;
+    for (const d of dots) { const q = (d.x-p.x)**2 + (d.y-p.y)**2; if (q < bd) { bd = q; best = d; } }
+    lastClick = performance.now(); wake(best, lastClick);
+  });
+  let prev = performance.now(), auto = 600;
+  function frame(now) {
+    const dt = Math.min(.05, (now - prev) / 1000); prev = now; const { ctx, w, h } = S;
+    if (now - lastClick > 16000 && now > auto) { wake(dots[Math.floor(Math.random()*dots.length)], now); auto = now + 16000; }
+    ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#07080B'; ctx.fillRect(0,0,w,h);
+    ctx.globalCompositeOperation = 'lighter';
+    const flashed = [];
+    for (const d of dots) {
+      const before = d.ph; d.ph += d.f * dt; if (d.ph >= 1) { d.ph -= 1; if (d.s) flashed.push(d); }
+      d.a += ((d.s ? 1 : 0) - d.a) * Math.min(1, dt * 2);
+    }
+    for (const src of flashed) for (const d of dots) {
+      if (d.s >= src.s) continue;
+      if ((d.x-src.x)**2 + (d.y-src.y)**2 < (sp*2.3)**2) { d.s = src.s; d.f = src.f; d.ph = src.ph; d.born = now; }
+    }
+    const spr = glow('rgba(255,236,205,1)');
+    for (const d of dots) {
+      const b = Math.exp(-4 * d.ph);                // lampo al passaggio di fase
+      const idle = .05 + .05 * Math.exp(-5 * d.ph);
+      const lum = idle * (1 - d.a) + (0.3 + .7 * b) * d.a;
+      const r = sp * (.35 + .9 * b * d.a);
+      ctx.globalAlpha = Math.min(1, lum);
+      ctx.drawImage(spr, d.x - r, d.y - r, r * 2, r * 2);
+      ctx.fillStyle = `rgba(255,246,230,${.25 + .75 * lum})`;
+      ctx.beginPath(); ctx.arc(d.x, d.y, 1.3 + 1.8 * b * d.a, 0, TAU); ctx.fill();
+    }
+    ctx.globalAlpha = 1; requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- A2 · lo stesso gesto ripetuto ----------
+(() => {
+  const S = setup('a2'); S.fit(); const N = 17; let origin = 0, t0 = performance.now();
+  const geom = () => { const m = S.w * .09, gap = (S.w - m * 2) / N; return { m, gap, cw: gap * .42, top: S.h * .16, bot: S.h * .86 }; };
+  S.c.addEventListener('click', e => { const p = pos(e, S.c), g = geom(); origin = Math.max(0, Math.min(N-1, Math.floor((p.x - g.m) / g.gap))); t0 = performance.now(); });
+  const gesture = u => u <= 0 || u >= 1 ? 0 : Math.pow(Math.sin(Math.PI * u), 2);
+  function frame(now) {
+    const { ctx, w, h } = S, g = geom(); const t = (now - t0) / 1000;
+    const lag = .13, dur = 1.5, period = (N * lag) + dur + 1.4, tt = t % period;
+    ctx.fillStyle = '#ECE8DF'; ctx.fillRect(0,0,w,h);
+    for (let i = 0; i < N; i++) {
+      const x = g.m + g.gap * (i + .5), k = Math.abs(i - origin);
+      ctx.strokeStyle = 'rgba(20,20,20,.16)'; ctx.lineWidth = 1;
+      const rr = g.cw / 2; ctx.beginPath(); ctx.roundRect(x - rr, g.top, g.cw, g.bot - g.top, rr); ctx.stroke();
+      const amp = (g.bot - g.top - g.cw) * (.32 + .68 * Math.min(1, k / 9));
+      for (let s = 7; s >= 0; s--) {                       // scia
+        const u = (tt - k * lag - s * .035) / dur, v = gesture(u);
+        const y = g.bot - rr - v * amp;
+        ctx.fillStyle = s ? `rgba(255,77,26,${.07 * (8 - s) / 8})` : '#FF4D1A';
+        if (!s) { ctx.shadowColor = 'rgba(255,90,30,.9)'; ctx.shadowBlur = 18 * (.3 + v); }
+        ctx.beginPath(); ctx.roundRect(x - rr + 1.5, y - rr * 1.6, g.cw - 3, rr * 3.2, rr); ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- B1 · fascio ----------
+(() => {
+  const S = setup('b1'); S.fit(); let path = [], t0 = 0;
+  function make(x0, y0) {
+    const r = rnd(Math.random() * 1e9), a = [r()*1.2+.4, r()*2+.6, r()*3+1], p = [r()*TAU, r()*TAU, r()*TAU];
+    let x = x0, y = y0, th = Math.atan2(S.h * .4 - y0, S.w * .7 - x0); path = [];
+    for (let i = 0; i < 900; i++) {
+      const s = i / 260; th += .012 * (Math.sin(s*a[0]+p[0]) + .6*Math.sin(s*a[1]+p[1]) + .3*Math.sin(s*a[2]+p[2]));
+      x += Math.cos(th) * 3; y += Math.sin(th) * 3; path.push({ x, y, nx: -Math.sin(th), ny: Math.cos(th) });
+      if (x < -200 || x > S.w + 200 || y < -200 || y > S.h + 200) break;
+    }
+    t0 = performance.now();
+  }
+  make(S.w * .08, S.h * .9);
+  S.c.addEventListener('click', e => { const p = pos(e, S.c); make(p.x, p.y); });
+  const K = 30, gap = 6.5, birth = 14, lag = 6;
+  function frame(now) {
+    const { ctx, w, h } = S, H = (now - t0) / 1000 * 140;
+    const end = path.length + K * lag + 260;
+    if (H > end) make(Math.random() * w * .3, h * (.5 + Math.random() * .45));
+    const fade = H > end - 160 ? Math.max(0, (end - H) / 160) : 1;
+    ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#06070A'; ctx.fillRect(0,0,w,h);
+    ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round';
+    for (let k = 0; k < K; k++) {
+      const side = k % 2 ? 1 : -1, off = side * Math.ceil(k / 2) * gap;
+      const start = k * birth, head = Math.min(path.length - 1, Math.floor(H - k * lag));
+      if (head <= start) continue;
+      const a = (k ? .55 - k * .012 : 1) * fade;
+      ctx.strokeStyle = `rgba(255,${238 - k*2},${214 - k*3},${a})`; ctx.lineWidth = k ? 1.1 : 2.2;
+      ctx.beginPath();
+      for (let i = start; i <= head; i++) { const q = path[i], ramp = Math.min(1, (i - start) / 30); const px = q.x + q.nx * off * ramp, py = q.y + q.ny * off * ramp; i === start ? ctx.moveTo(px, py) : ctx.lineTo(px, py); }
+      ctx.stroke();
+      if (head < path.length - 1) { const q = path[head], r = k ? 9 : 22; ctx.globalAlpha = fade; ctx.drawImage(glow('rgba(255,240,215,1)'), q.x + q.nx*off - r, q.y + q.ny*off - r, r*2, r*2); ctx.globalAlpha = 1; }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- B2 · retino che cresce ----------
+(() => {
+  const S = setup('b2'); S.fit(); let ox = 0, oy = 0, t0 = 0;
+  const reset = (x, y) => { ox = x; oy = y; t0 = performance.now(); };
+  reset(S.w * .2, S.h * .82);
+  S.c.addEventListener('click', e => { const p = pos(e, S.c); reset(p.x, p.y); });
+  function frame(now) {
+    const { ctx, w, h } = S, t = (now - t0) / 1000, sp = 13, ring = 34, Q = 14;
+    const front = t * 190, maxD = Math.hypot(Math.max(ox, w-ox), Math.max(oy, h-oy));
+    if (front > maxD + 900) reset(w * (.1 + Math.random() * .8), h * (.1 + Math.random() * .8));
+    ctx.fillStyle = '#1733F5'; ctx.fillRect(0,0,w,h); ctx.fillStyle = '#FFFFFF';
+    for (let y = sp/2; y < h; y += sp) for (let x = sp/2; x < w; x += sp) {
+      const d = Math.hypot(x - ox, y - oy), q = Math.floor(d / ring);
+      const target = .5 + (sp * .62 - .5) * Math.min(1, q / Q);
+      const local = ease((front - q * ring) / 90);
+      const r = .45 + (target - .45) * local;
+      ctx.globalAlpha = local > 0 ? 1 : .28;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    const pulse = 1 + .4 * Math.sin(now / 260);
+    ctx.drawImage(glow('rgba(255,255,255,1)'), ox - 14*pulse, oy - 14*pulse, 28*pulse, 28*pulse);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- C1 · lettere uguali ----------
+(() => {
+  const S = setup('c1'); let cells = [], fs = 0, lastClick = -1e9, nextAuto = 900;
+  const pool = 'aaaeeeeiiiooouuurrnnttssllccmmddppvvggbfz';
+  S.onfit = () => {
+    fs = S.w / 22; const cols = Math.floor(S.w / (fs * .72)), rows = Math.floor(S.h / (fs * 1.05)); cells = [];
+    const cw = S.w / cols, ch = S.h / rows;
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++)
+      cells.push({ x: (i + .5) * cw, y: (j + .62) * ch, g: pool[Math.floor(Math.random() * pool.length)], at: Infinity, trace: 0 });
+  };
+  S.fit();
+  function fire(cell, now) {
+    for (const c of cells) if (c.g === cell.g) { const d = Math.hypot(c.x - cell.x, c.y - cell.y); c.at = now + d * 1.6; }
+  }
+  S.c.addEventListener('click', e => {
+    const p = pos(e, S.c); let best = cells[0], bd = 1e9;
+    for (const c of cells) { const q = (c.x-p.x)**2 + (c.y-p.y)**2; if (q < bd) { bd = q; best = c; } }
+    lastClick = performance.now(); fire(best, lastClick);
+  });
+  function frame(now) {
+    const { ctx, w, h } = S;
+    if (now > nextAuto && now - lastClick > 6000) { fire(cells[Math.floor(Math.random()*cells.length)], now); nextAuto = now + 4200; }
+    ctx.fillStyle = '#F2EFE9'; ctx.fillRect(0,0,w,h); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+    for (const c of cells) {
+      const age = (now - c.at) / 1000;
+      const hot = age >= 0 ? Math.exp(-age * 1.1) : 0;
+      if (age >= 0 && age < .05) c.trace = Math.min(1, c.trace + .34);
+      if (hot > .02) {
+        ctx.globalAlpha = hot * .9; const r = fs * (1 + 1.4 * hot);
+        ctx.drawImage(glow('rgba(255,120,40,1)'), c.x - r, c.y - fs*.35 - r, r*2, r*2); ctx.globalAlpha = 1;
+      }
+      const wgt = hot > .05 || c.trace > .3 ? 800 : 400;
+      ctx.font = `${wgt} ${fs}px ui-monospace, "SF Mono", Menlo, monospace`;
+      const base = .2 + .35 * c.trace;
+      ctx.fillStyle = hot > .02 ? `rgb(${Math.round(20 + 235*hot)},${Math.round(20 + 60*hot)},${Math.round(20)})` : `rgba(20,20,20,${base})`;
+      ctx.fillText(c.g, c.x, c.y);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- C2 · righe che prendono il passo ----------
+(() => {
+  const S = setup('c2'); S.fit(); let origin = 0, t0 = performance.now();
+  const ROWS = 11, word = 'o o o o o o o o o o o o o o o o o o o o o o o o';
+  S.c.addEventListener('click', e => { const p = pos(e, S.c); origin = Math.max(0, Math.min(ROWS - 1, Math.floor(p.y / (S.h / ROWS)))); t0 = performance.now(); });
+  function frame(now) {
+    const { ctx, w, h } = S, t = (now - t0) / 1000, rh = h / ROWS;
+    ctx.fillStyle = '#0A0A0C'; ctx.fillRect(0,0,w,h);
+    const fs = rh * .78; ctx.textBaseline = 'middle';
+    for (let j = 0; j < ROWS; j++) {
+      const k = Math.abs(j - origin), local = t - k * .45;        // ogni riga parte dopo la precedente
+      const engaged = ease(local / 1.2);
+      const speed = 70, phase = local > 0 ? local * speed : 0;
+      const y = (j + .5) * rh;
+      // binario
+      ctx.font = `200 ${fs}px ui-sans-serif, -apple-system, "Helvetica Neue", sans-serif`;
+      ctx.fillStyle = `rgba(255,255,255,${.07 + .05 * engaged})`;
+      ctx.fillText(word, 10, y);
+      // la luce: un blocco pieno che scorre con lo stesso passo della prima riga
+      const pitch = w / 3.2, x0 = ((phase % pitch) + pitch) % pitch - pitch;
+      ctx.save(); ctx.beginPath(); ctx.rect(0, y - rh/2, w, rh); ctx.clip();
+      for (let x = x0; x < w + pitch; x += pitch) {
+        const g = ctx.createLinearGradient(x, 0, x + pitch * .55, 0);
+        g.addColorStop(0, 'rgba(255,214,120,0)'); g.addColorStop(.85, `rgba(255,214,120,${.9 * engaged})`); g.addColorStop(1, 'rgba(255,214,120,0)');
+        ctx.fillStyle = g; ctx.font = `800 ${fs}px ui-sans-serif, -apple-system, "Helvetica Neue", sans-serif`;
+        ctx.save(); ctx.beginPath(); ctx.rect(x, y - rh/2, pitch * .55, rh); ctx.clip(); ctx.fillText(word, 10, y); ctx.restore();
+      }
+      ctx.restore();
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ---------- D1 · comando che si dosa ----------
+(() => {
+  const S = setup('d1'); S.fit(); const N = 9; let charge = 0, holding = false, holdAt = 0, idleSince = performance.now();
+  const slots = Array.from({ length: N }, () => ({ e: 0, mem: 0, at: Infinity, add: 0 }));
+  const geom = () => { const r = Math.min(S.h * .13, S.w * .032), cx = S.w * .1, gap = (S.w * .93 - (cx + r * 3)) / (N - 1); return { r, cx, cy: S.h * .5, gap, sx: cx + r * 3.2 }; };
+  const down = () => { holding = true; holdAt = performance.now(); };
+  const up = () => {
+    if (!holding) return; holding = false; idleSince = performance.now();
+    const n = Math.max(1, Math.round(charge * N)); const now = performance.now();
+    for (let i = 0; i < n; i++) { slots[i].at = now + 140 + i * 120; slots[i].add = .45; }
+    charge = 0;
+  };
+  S.c.addEventListener('pointerdown', down); window.addEventListener('pointerup', up);
+  window.addEventListener('keydown', e => { if (e.code === 'Space' && !holding && document.activeElement === document.body) { e.preventDefault(); down(); } });
+  window.addEventListener('keyup', e => { if (e.code === 'Space') up(); });
+  let prev = performance.now(), demo = 0;
+  function frame(now) {
+    const dt = Math.min(.05, (now - prev) / 1000); prev = now; const { ctx, w, h } = S, g = geom();
+    if (!holding && now - idleSince > 4500) { demo = .25 + Math.random() * .7; holding = true; holdAt = now; idleSince = now + 1e9; }
+    if (holding) { charge = Math.min(1, (now - holdAt) / 2200); if (demo && charge >= demo) { demo = 0; up(); } }
+    ctx.globalCompositeOperation = 'source-over'; ctx.fillStyle = '#0B0B0D'; ctx.fillRect(0,0,w,h);
+    // comando
+    ctx.strokeStyle = 'rgba(255,255,255,.22)'; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.arc(g.cx, g.cy, g.r * 1.45, 0, TAU); ctx.stroke();
+    if (charge > 0) { ctx.strokeStyle = '#FFE7C2'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(g.cx, g.cy, g.r * 1.45, -Math.PI/2, -Math.PI/2 + TAU * charge); ctx.stroke(); }
+    ctx.globalCompositeOperation = 'lighter';
+    const cr = g.r * (1 + .35 * charge);
+    ctx.globalAlpha = .35 + .65 * charge; ctx.drawImage(glow('rgba(255,231,194,1)'), g.cx - cr*2.4, g.cy - cr*2.4, cr*4.8, cr*4.8); ctx.globalAlpha = 1;
+    ctx.fillStyle = `rgba(255,240,220,${.55 + .45 * charge})`; ctx.beginPath(); ctx.arc(g.cx, g.cy, g.r * .62, 0, TAU); ctx.fill();
+    // cerchi uguali
+    for (let i = 0; i < N; i++) {
+      const s = slots[i], x = g.sx + i * g.gap;
+      if (now >= s.at) { s.e = Math.min(1.2, s.e + s.add); s.mem = Math.min(1, s.mem + .12); s.at = Infinity; }
+      s.e += (s.mem * .45 - s.e) * Math.min(1, dt * .9);       // si spegne fino alla memoria accumulata
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.strokeStyle = `rgba(255,255,255,${.14 + .2 * s.mem})`; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(x, g.cy, g.r, 0, TAU); ctx.stroke();
+      ctx.globalCompositeOperation = 'lighter';
+      if (s.e > .01) {
+        const r = g.r * (1.6 + 1.6 * Math.min(1, s.e)); ctx.globalAlpha = Math.min(1, s.e);
+        ctx.drawImage(glow('rgba(255,231,194,1)'), x - r, g.cy - r, r*2, r*2); ctx.globalAlpha = 1;
+        ctx.fillStyle = `rgba(255,240,220,${Math.min(1, s.e)})`; ctx.beginPath(); ctx.arc(x, g.cy, g.r * .62, 0, TAU); ctx.fill();
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
