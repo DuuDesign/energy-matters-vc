@@ -1,7 +1,7 @@
 # Energy Matters — Visual concept
 
 ## Chi e cosa
-Davide (magistrale in Design Sistemico, Politecnico di Torino) e il collega Edoardo scrivono una tesi di ricerca e progetto in design dei servizi e del prodotto. Ora chiudono il **Book 1**: tutto il primo diamante (la ricerca), primo di due book. Scadenza: 16–17 dicembre 2026.
+Davide (magistrale in Design Sistemico, Politecnico di Torino) e il collega Edoardo scrivono una tesi di ricerca e progetto in design dei servizi e del prodotto. Ora chiudono i contenuti del primo diamante (la ricerca): un pezzo consegnato al relatore ogni giorno entro le 19:30, tutto chiuso entro il 17 dicembre 2026. Il **Book 1** raccoglie i contenuti man mano che si chiudono; obiettivo di chiusura del book: 31 dicembre 2026. Piano per fasi: `docs/piano.md`.
 
 ## Il tuo compito
 Supporti Davide nella definizione del **visual concept** — stile comunicativo, design system, firma — e nella sua applicazione, al Book 1 e oltre. La narrazione e la struttura dei contenuti del book sono di Edoardo: non le gestisci.
@@ -28,7 +28,7 @@ La fase corrente è scritta in `STATO.md`.
 - **Aprire:** solo questo file. Non aprire `contesto/tema.md` né `contesto/kit/`.
 - **Dalle prove in poi:** `contesto/tema.md` e `contesto/kit/`.
 - **Declinare:** + vocabolario dei tipi di pagina e di blocco (da definire con Edoardo).
-- **Applicare al book:** contenuti dalla struttura di Edoardo.
+- **Applicare al book:** contenuti dalla struttura di Edoardo; solo documenti chiusi, elencati in `STATO.md`.
 - **Quando valuti, in qualsiasi fase:** `criteri-visual-concept.md`.
 - **Pubblico e supporti:** `contesto/pubblico-supporti.md`.
 - **Ruoli, deleghe, ambienti:** `docs/ruoli-e-ambienti.md`.
