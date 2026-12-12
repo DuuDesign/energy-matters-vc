@@ -37,3 +37,11 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
 - **Portali:** usati Pinterest e Cosmos; raggiunti senza immagini tenute Are.na, Same Energy, Behance, It's Nice That.
 - **Verifica a metà giro:** non prevista allora.
 - **Tenute e scarti:** tenute 06, 09, 28, 40, 58, 70; la 70 per il senso di tranquillità e ordine che restituisce. Il giro ha portato alla correzione "Il giro che cercava la descrizione".
+
+## 2026-12-12 — aprire — giro 05 di /esplora
+- **Input:** tranquillità e ordine, e insieme un'esperienza potente ma alla tua portata. Chiave 2 riscritta da Davide: contrasto tra forme indefinite con gradiente e forme definite di contenimento in monoline nera.
+- **Partenza:** tenute del giro 04 (06, 09, 28, 40, 58, 70) e frame "References" in Figma (node 31:57); dopo la verifica, le tenute 05 e 08 del primo lotto. Solo ricerca per somiglianza visiva (Cosmos da immagine caricata, Same Energy, pin simili di Pinterest); nessuna query testuale decisiva.
+- **Immagini:** 25 in due lotti. Primo lotto 10 (A–D); dopo la verifica 15 (E–I): 2 interfacce, 2 tipografia, 5 editoria, 4 stampa e grafica, 1 packaging, 0 motion.
+- **Portali:** usati Cosmos e Pinterest; Same Energy raggiunto senza immagini tenute; Are.na verificato, non usato.
+- **Verifica a metà giro:** Davide tiene solo 05 e 08 e chiede di correggere la rotta; il secondo lotto riparte da quelle due.
+- **Tenute e scarti:** primo lotto: tenute 05 e 08, scartate le altre otto; 11–25 da indicare.
