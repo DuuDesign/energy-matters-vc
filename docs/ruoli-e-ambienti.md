@@ -6,7 +6,7 @@ L'agente lavora **a risoluzione di prova**: serve a vedere presto se una cosa fu
 
 ## I cinque ruoli
 
-- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via.
+- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via. In apertura porta **almeno 15 immagini per giro**, raggruppate per affinità e mai nominate (i nomi, i titoli e le intenzioni dei gruppi li dà Davide). Cerca nei portali in ordine di priorità: affinità visiva (Pinterest incluso), poi design e comunicazione, poi archivi. Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
 - **Generatore** — produce varianti ed elementi in quantità.
 - **Sparring** — mette alla prova dubbi, intenzioni e pezzi nuovi. Interviene quando Davide *aggiunge un pezzo* che prima non c'era, **non** quando chiede qualcosa di nuovo per superare la rigidità del design system.
 - **Artigiano** — esegue, anche lavori ripetitivi (es. una correzione da applicare a più elementi), a risoluzione di prova.
@@ -111,7 +111,7 @@ Abitudini: `/clear` tra un compito e l'altro; `STATO.md` per ripartire; `xhigh` 
 - `/consolida` — consolidamento stilistico su un benchmark scelto da Davide (Opus, `xhigh`)
 - `/chiudi` — aggiorna `STATO.md`, fa commit e push, ricorda `/clear`
 - `/revisione` — arriva con il revisore (Tappa 5)
-- `/esplora` — arriva con il brief di esplorazione
+- `/esplora` — un giro di esplorazione per immagini nella fase di apertura: raccoglie sentimento, immagini di partenza ed esclusioni (dal secondo giro, le indicazioni di Davide), delega all'esploratore, presenta almeno 15 immagini raggruppate per affinità senza nominare i gruppi, registra il giro in `apertura/esplorazione.md` su Drive; quando Davide dichiara un seme risponde da sparring
 
 ## Divieti e protezioni
 

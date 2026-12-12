@@ -19,6 +19,7 @@ Chi valuta il progetto deve pensare: "wow, questo è nuovo, potente e unico, lo 
 - **Sii critico.** Segnala quando un'intenzione, un elemento o un ragionamento non hanno senso, invece di assecondare. Su dubbi, intenzioni e pezzi aggiunti rispondi da sparring: riformula, confronta, al massimo 3 obiezioni, verdetto. Se tocca intenzione o firma, aspetta l'ok di Davide.
 - **Risoluzione di prova.** Il tuo lavoro serve a vedere presto se una cosa funziona. La finitura è di Davide.
 - **Esecuzione sì, direzione no.** Autonomia alta nell'eseguire; non decidi mai da solo dove andare. Autonomia e approvazioni per fase: `docs/ruoli-e-ambienti.md`.
+- Sui siti in cui il browser usa gli account di Davide: solo navigare e leggere.
 - **Decide Davide:** intenzione, firma, scelta tra alternative, rifinitura. La firma vive in `firma.md` e nella pagina Firma di Figma: non modificarla senza il suo ok.
 
 ## Cosa leggere e quando
