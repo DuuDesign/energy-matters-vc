@@ -45,3 +45,12 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
 - **Portali:** usati Cosmos e Pinterest; Same Energy raggiunto senza immagini tenute; Are.na verificato, non usato.
 - **Verifica a metà giro:** Davide tiene solo 05 e 08 e chiede di correggere la rotta; il secondo lotto riparte da quelle due.
 - **Tenute e scarti:** primo lotto: tenute 05 e 08, scartate le altre otto; 11–25 da indicare.
+
+## 2026-12-12 — aprire — correzione di /esplora dopo i giri 04 e 05
+- **Fatto:** autodiagnosi sui giri 04 e 05 confrontati con il frame References, poi correzione dell'harness su indicazione di Davide.
+- **Correzioni di Davide — terzo ratchet della prova sul campo:**
+  - *Cosa non andava:* nessuna immagine dei giri 04 e 05 reggeva accanto alle references; lo scopo, arricchirle, è mancato. Chiavi tradotte in qualità generiche; "lontano da AI e glassmorphism" letto come "lontano dal digitale"; il giro 05 ripartito dalle tenute del 04 con la sola somiglianza visiva; quote, soglia dei 1000 px, divieto di seguire gli autori e Sonnet hanno spinto verso immagini sicure e medie.
+  - *Cosa ha voluto:* (1) ogni giro riparte dal frame References, le tenute vengono dopo; (2) le chiavi sono le righe di Davide su cosa conta in ciascuna reference (nuova sezione in `esplorazione.md`); (3) si seguono gli autori delle references, la somiglianza visiva è di supporto, il testo l'ultima risorsa; (4) ogni immagine passa il confronto con le references; (5) lotti di circa 10, nessuna quota, verifica dopo circa 5, soglia di risoluzione a circa 600 px; (6) Opus per i giri. Le esclusioni riguardano i soggetti, non il linguaggio di resa.
+  - *File toccati:* `.claude/commands/esplora.md`, `.claude/agents/esploratore.md`, `.claude/skills/visual-concept/SKILL.md` (episodio "I giri che scendevano dal tetto"), `docs/ruoli-e-ambienti.md`; in Drive, `apertura/esplorazione.md`.
+- **Limiti:** impegno alto su Opus consuma di più sul piano Pro; la soglia di 600 px l'ho scelta io. Resta aperta la riserva dello sparring: le references parlano il linguaggio degli assistenti AI, il progetto non si presenta mai come un aiutante.
+- **Candidati ratchet:** nessuno oltre quelli applicati.
