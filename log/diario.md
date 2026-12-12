@@ -1,6 +1,6 @@
 # Diario
 
-Una voce per sessione, aggiunta da `/chiudi`. Si aggiunge in fondo e non si riscrive mai.
+Una voce per sessione, aggiunta da `/chiudi`, e una per ogni giro di esplorazione, aggiunta da `/esplora` alla fine del giro. Si aggiunge in fondo e non si riscrive mai.
 La traccia automatica delle chiamate è in `traccia.log` (non versionata).
 
 ## 2026-12-12 — aprire — giro 01 di /esplora e primo ratchet della prova sul campo
@@ -21,3 +21,19 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
   - *File toccati:* `.claude/commands/esplora.md`, `.claude/agents/esploratore.md`, `.claude/skills/visual-concept/SKILL.md` (episodio "Il giro che illustrava il brief").
 - **Limiti:** tenute e scarti del giro 02 non ancora indicati da Davide in `esplorazione.md`.
 - **Candidati ratchet:** nessuno oltre quelli applicati.
+
+## 2026-12-12 — aprire — giro 03 di /esplora (voce recuperata da `esplorazione.md`)
+- **Input:** stesso brief del giro 02 (un gesto semplice che crea a cascata effetti positivi; la persona al centro); niente letteralità, niente fondo nero.
+- **Partenza:** le prove generate tenute nel giro 02 (A2, B1, C1, D1), tradotte in quattro chiavi; query testuali, tra cui "staggered repetition poster typography", "parallel offset lines curve poster white", "highlighted letters typography", "hardware dial interface light".
+- **Immagini:** 15 in 5 gruppi (A–E): 6 grafica e poster, 5 tipografia, 2 interfacce/prodotto, 0 motion, 2 foto.
+- **Portali:** usati Pinterest e Cosmos; Behance raggiunto senza immagini tenute.
+- **Verifica a metà giro:** non prevista allora.
+- **Tenute e scarti:** da indicare.
+
+## 2026-12-12 — aprire — giro 04 di /esplora (voce recuperata da `esplorazione.md`)
+- **Input:** seme "energia nelle tue mani"; un'esperienza potente ma alla tua portata. Da evitare: mani con sfere o lampadine, stock dell'energia, sfere degli assistenti AI, glassmorphism; le mani sono il senso, non il soggetto.
+- **Partenza:** immagine mentale (un oggetto trasparente con un gradiente radiante dentro) e frame "References" in Figma (node 31:57), non usato come punto di partenza; query testuali che ricalcavano la descrizione e nomi di artisti (es. "cast resin sculpture translucent gradient", "translucent product design light object", "Olafur Eliasson colour glass light white").
+- **Immagini:** 73 in 8 gruppi (A–H): 34 artefatti di comunicazione e design (7 grafica e poster, 5 tipografia, 5 interfacce e web, 4 motion come fotogrammi, 8 editoria, 5 packaging), 39 materia, oggetti, light art, architettura e foto.
+- **Portali:** usati Pinterest e Cosmos; raggiunti senza immagini tenute Are.na, Same Energy, Behance, It's Nice That.
+- **Verifica a metà giro:** non prevista allora.
+- **Tenute e scarti:** tenute 06, 09, 28, 40, 58, 70; la 70 per il senso di tranquillità e ordine che restituisce. Il giro ha portato alla correzione "Il giro che cercava la descrizione".

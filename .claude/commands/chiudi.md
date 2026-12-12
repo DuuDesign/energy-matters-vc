@@ -22,6 +22,7 @@ Chiudi la sessione:
    - **Limiti:** dove hai dovuto inventare, cosa è stato bloccato, cosa non hai raggiunto.
    - **Candidati ratchet:** regole che secondo te mancano nell'harness, da proporre a Davide (non applicarle).
    ```
+   I giri di `/esplora` hanno già la loro voce, scritta da `/esplora`: nella voce di sessione non ripeterli, rimanda alla voce del giro e riporta solo il resto (correzioni, decisioni, limiti).
    Se un campo è vuoto scrivi "nessuna". Per ricostruire gli strumenti usati puoi leggere `log/traccia.log`.
 3. Fai commit e push su `main` (diario incluso) con un messaggio che riassume la sessione.
 4. Ricorda a Davide di usare `/clear` prima del prossimo compito.
