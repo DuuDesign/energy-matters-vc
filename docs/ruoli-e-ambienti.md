@@ -6,7 +6,7 @@ L'agente lavora **a risoluzione di prova**: serve a vedere presto se una cosa fu
 
 ## I cinque ruoli
 
-- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via. In apertura porta **almeno 15 immagini per giro**, raggruppate per affinità e mai nominate (i nomi, i titoli e le intenzioni dei gruppi li dà Davide). Cerca nei portali in ordine di priorità: affinità visiva (Pinterest incluso), poi design e comunicazione, poi archivi. Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
+- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via. In apertura porta **almeno 15 immagini per giro**, raggruppate per affinità e mai nominate (i nomi, i titoli e le intenzioni dei gruppi li dà Davide); per ogni immagine solo fonte e una riga sugli elementi visivi (forma, materia, luce, colore, gesto, composizione), nessuna intenzione. Cerca nei portali in ordine di priorità: affinità visiva (Pinterest incluso), poi design e comunicazione, poi archivi. Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
 - **Generatore** — produce varianti ed elementi in quantità.
 - **Sparring** — mette alla prova dubbi, intenzioni e pezzi nuovi. Interviene quando Davide *aggiunge un pezzo* che prima non c'era, **non** quando chiede qualcosa di nuovo per superare la rigidità del design system.
 - **Artigiano** — esegue, anche lavori ripetitivi (es. una correzione da applicare a più elementi), a risoluzione di prova.
@@ -21,10 +21,10 @@ Criterio: al ruolo serve il contesto della conversazione (→ agente principale)
 | Sparring | agente principale | quello della sessione | gli serve il contesto per capire cosa si sta cercando |
 | Artigiano | agente principale | quello della sessione | esegue sui file del lavoro in corso, in continuità |
 | Generatore | agente principale; subagent solo per grandi quantità di varianti | subagent: `sonnet` | molte varianti in parallelo senza riempire il contesto principale |
-| Esploratore | subagent | `sonnet` | la navigazione produce molto rumore; restituisce solo la selezione con le intenzioni estratte |
+| Esploratore | subagent | `sonnet` | la navigazione produce molto rumore; restituisce solo la selezione; in apertura con i soli elementi visivi, senza intenzioni |
 | Revisore | subagent | `sonnet` (`opus` per la revisione finale prima della consegna) | deve giudicare senza il contesto di chi ha prodotto il lavoro |
 
-Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entrambi devono giudicare con criterio (estrarre intenzioni, applicare la rubrica). Si riserva a eventuali compiti meccanici futuri.
+Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entrambi devono giudicare con criterio (riconoscere affinità visive, applicare la rubrica). Si riserva a eventuali compiti meccanici futuri.
 
 ## Come cambia comportamento l'agente principale
 

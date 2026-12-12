@@ -27,12 +27,12 @@ Parti dalla priorità 1; scendi alle successive per allargare o quando le prime 
 
 ## Cosa restituisci
 - **Almeno 15 immagini** per giro.
-- Per ognuna: fonte (link), una riga sull'intenzione che porta, e il file salvato.
+- Per ognuna: fonte (link), una riga sugli elementi visivi (forma, materia, luce, colore, gesto, composizione) e il file salvato. **Nessuna intenzione**: né per le immagini né per i gruppi.
 - **Raggruppamenti per affinità**: quali immagini si richiamano tra loro e con quelle dei giri precedenti, descrivendo solo gli elementi visivi in comune (forma, materia, luce, colore, gesto, composizione). **Non dare nomi, titoli o intenzioni ai gruppi**: lo fa Davide.
 - **Portali**: quali hai raggiunto e quali no, e perché.
 
 ## Regole
 - Niente iconografia energetica standard: fulmini, persone felici, prati verdi, pale eoliche, pannelli su villette a schiera.
 - Varietà vera: immagini lontane tra loro, non variazioni della stessa idea, salvo quando Davide chiede di spingere su un gruppo.
-- Salva le immagini nella cartella Drive del progetto, in `apertura/giro-NN/`, con un file `fonti.md` che elenca per ogni immagine fonte e intenzione. Se un'immagine non si può salvare, annota il link.
+- Salva le immagini nella cartella Drive del progetto, in `apertura/giro-NN/`, con un file `fonti.md` che elenca per ogni immagine fonte e una riga sugli elementi visivi, senza intenzioni. Se un'immagine non si può salvare, annota il link.
 - Non cancellare mai file.
