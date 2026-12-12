@@ -6,7 +6,7 @@ L'agente lavora **a risoluzione di prova**: serve a vedere presto se una cosa fu
 
 ## I cinque ruoli
 
-- **Esploratore** — arricchisce le references di Davide: porta immagini che reggano accanto alle sue e presenta alternative tra cui Davide sceglie; Davide guida il giro successivo, e così via. In apertura porta **circa 10 immagini per giro**, solo quelle all'altezza delle references, senza quote di numero o di tipo; le raggruppa per affinità senza nominarle (i nomi, i titoli e le intenzioni dei gruppi li dà Davide); per ogni immagine solo fonte, autore se noto e una riga sugli elementi visivi, nessuna intenzione. **Parte sempre dal frame References** e dalle righe di Davide su cosa conta in ciascuna reference, che fanno da chiavi; le tenute dei giri precedenti vengono dopo. Cerca soprattutto **seguendo gli autori delle references** (studio, designer, altri progetti, studi vicini); la somiglianza visiva (Same Energy, Pinterest, Cosmos, Are.na) è di supporto e il testo è l'ultima risorsa, mai con la descrizione del brief né con nomi presi dalla memoria. Ogni immagine passa il confronto con le references (livello di esecuzione, scala, contrasto, intensità). Le esclusioni riguardano i soggetti, non il linguaggio di resa. Dopo circa 5 immagini si ferma e le mostra a Davide in Figma: proseguire, correggere la rotta o fermarsi. Lo svolge l'**agente principale con Claude in Chrome**, sui portali di priorità 1 (affinità visiva: Pinterest, Are.na, Same Energy, Cosmos) e 2 (design e comunicazione); prima di produrre un giro verifica di raggiungere almeno due portali di priorità 1, altrimenti si ferma e avvisa Davide. Il subagent `esploratore` è facoltativo, solo per gli archivi pubblici (priorità 3). Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
+- **Esploratore** — **solo su richiesta esplicita di Davide**: la fase di apertura la gestisce Davide da solo. Quando lo chiede, arricchisce le references di Davide: porta immagini che reggano accanto alle sue e presenta alternative tra cui Davide sceglie; Davide guida il giro successivo, e così via. In apertura porta **circa 10 immagini per giro**, solo quelle all'altezza delle references, senza quote di numero o di tipo; le raggruppa per affinità senza nominarle (i nomi, i titoli e le intenzioni dei gruppi li dà Davide); per ogni immagine solo fonte, autore se noto e una riga sugli elementi visivi, nessuna intenzione. **Parte sempre dal frame References** e dalle righe di Davide su cosa conta in ciascuna reference, che fanno da chiavi; le tenute dei giri precedenti vengono dopo. Cerca soprattutto **seguendo gli autori delle references** (studio, designer, altri progetti, studi vicini); la somiglianza visiva (Same Energy, Pinterest, Cosmos, Are.na) è di supporto e il testo è l'ultima risorsa, mai con la descrizione del brief né con nomi presi dalla memoria. Ogni immagine passa il confronto con le references (livello di esecuzione, scala, contrasto, intensità). Le esclusioni riguardano i soggetti, non il linguaggio di resa. Dopo circa 5 immagini si ferma e le mostra a Davide in Figma: proseguire, correggere la rotta o fermarsi. Lo svolge l'**agente principale con Claude in Chrome**, sui portali di priorità 1 (affinità visiva: Pinterest, Are.na, Same Energy, Cosmos) e 2 (design e comunicazione); prima di produrre un giro verifica di raggiungere almeno due portali di priorità 1, altrimenti si ferma e avvisa Davide. Il subagent `esploratore` è facoltativo, solo per gli archivi pubblici (priorità 3). Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
 - **Generatore** — produce varianti ed elementi in quantità. Lavora nell'agente principale; diventa subagent solo per lotti molto grandi di varianti.
 - **Sparring** — mette alla prova dubbi, intenzioni e pezzi nuovi. Interviene quando Davide *aggiunge un pezzo* che prima non c'era, **non** quando chiede qualcosa di nuovo per superare la rigidità del design system.
 - **Artigiano** — esegue, anche lavori ripetitivi (es. una correzione da applicare a più elementi), a risoluzione di prova.
@@ -34,6 +34,7 @@ Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entramb
 
 ## Cosa resta di Davide
 
+- la fase di apertura, gestita da solo: l'agente interviene solo se Davide lo chiede esplicitamente
 - la prima stesura della moodboard
 - l'essenza e la scelta dell'intenzione
 - la decisione sulla firma
@@ -60,7 +61,7 @@ Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entramb
 
 | Fase | Agente | Davide |
 |---|---|---|
-| 1. Aprire | esploratore sui riferimenti; sparring sull'intenzione | prima stesura moodboard; essenza e scelta dell'intenzione |
+| 1. Aprire | nessuno di default: interviene solo se Davide lo chiede esplicitamente (esploratore sui riferimenti, sparring sull'intenzione) | gestisce la fase da solo: riferimenti, prima stesura moodboard, essenza e scelta dell'intenzione |
 | 2. Cercare per prove | generatore (varianti); artigiano (modifica materiale grezzo per testarlo); sparring sui dubbi | scelta |
 | 3. Chiudere | sparring sulla firma proposta; revisore (test dei layer, esecuzione del test della foto qualunque) | decisione sulla firma |
 | 4. Declinare | generatore (elementi, casi d'uso); artigiano (correzioni a cascata); revisore | rifinitura |
@@ -74,7 +75,7 @@ Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entramb
 
 | Fase | Autonomia | Si ferma e aspetta Davide quando… |
 |---|---|---|
-| Aprire | alta su ricerca, raccolta e presentazione, seguendo le regole in modo chiaro e diretto; bassa sulla decisione | ha circa 10 immagini del giro (verifica a metà: proseguire, correggere, fermarsi); finisce un giro di esplorazione: Davide sceglie e guida il successivo |
+| Aprire | nessuna di propria iniziativa: la fase è di Davide, l'agente interviene solo se lui lo chiede esplicitamente; quando lo chiede, alta su ricerca, raccolta e presentazione, bassa sulla decisione | ha circa 10 immagini del giro (verifica a metà: proseguire, correggere, fermarsi); finisce un giro di esplorazione: Davide sceglie e guida il successivo |
 | Cercare per prove | media: genera solo quando Davide lo chiede, secondo le sue direttive | ha pronte le varianti richieste |
 | Chiudere | bassa: propone ed esegue test | la firma è da decidere |
 | Declinare | alta sulla varietà dei componenti; bassa sulla direzione (es. non decide da solo per quale interfaccia realizzare componenti: glielo dice Davide) | ha un lotto pronto per la rifinitura |
@@ -112,7 +113,7 @@ Abitudini: `/clear` tra un compito e l'altro; `STATO.md` per ripartire; `xhigh` 
 - `/consolida` — consolidamento stilistico su un benchmark scelto da Davide (Opus, `xhigh`)
 - `/chiudi` — aggiorna `STATO.md`, aggiunge la voce di sessione al diario, fa commit e push, ricorda `/clear`
 - `/revisione` — lancia il revisore e posiziona le pill numerate dei problemi; `/revisione finale` usa Opus
-- `/esplora` — un giro di esplorazione per immagini nella fase di apertura, uno per sessione (consiglia Opus, impegno alto): raccoglie sentimento, references ed esclusioni (dal secondo giro, le indicazioni di Davide), chiede a Davide cosa conta in ogni reference e usa le sue righe come chiavi, verifica di raggiungere almeno due portali di priorità 1, esplora con Claude in Chrome seguendo gli autori delle references e, di supporto, la somiglianza visiva (subagent `esploratore` facoltativo per gli archivi), filtra ogni immagine con il confronto con le references, si ferma dopo circa 5 immagini per la verifica di Davide, presenta circa 10 immagini raggruppate per affinità senza nominare i gruppi, registra il giro in `drive/apertura/esplorazione.md` e la sua voce in `log/diario.md`, ricorda `/clear`; quando Davide dichiara un seme risponde da sparring
+- `/esplora` — solo quando Davide lo lancia: un giro di esplorazione per immagini nella fase di apertura, uno per sessione (consiglia Opus, impegno alto): raccoglie sentimento, references ed esclusioni (dal secondo giro, le indicazioni di Davide), chiede a Davide cosa conta in ogni reference e usa le sue righe come chiavi, verifica di raggiungere almeno due portali di priorità 1, esplora con Claude in Chrome seguendo gli autori delle references e, di supporto, la somiglianza visiva (subagent `esploratore` facoltativo per gli archivi), filtra ogni immagine con il confronto con le references, si ferma dopo circa 5 immagini per la verifica di Davide, presenta circa 10 immagini raggruppate per affinità senza nominare i gruppi, registra il giro in `drive/apertura/esplorazione.md` e la sua voce in `log/diario.md`, ricorda `/clear`; quando Davide dichiara un seme risponde da sparring
 
 ## Divieti e protezioni
 

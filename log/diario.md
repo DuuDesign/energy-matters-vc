@@ -54,3 +54,17 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
   - *File toccati:* `.claude/commands/esplora.md`, `.claude/agents/esploratore.md`, `.claude/skills/visual-concept/SKILL.md` (episodio "I giri che scendevano dal tetto"), `docs/ruoli-e-ambienti.md`; in Drive, `apertura/esplorazione.md`.
 - **Limiti:** impegno alto su Opus consuma di più sul piano Pro; la soglia di 600 px l'ho scelta io. Resta aperta la riserva dello sparring: le references parlano il linguaggio degli assistenti AI, il progetto non si presenta mai come un aiutante.
 - **Candidati ratchet:** nessuno oltre quelli applicati.
+
+## 2026-12-12 — aprire — giro 06 di /esplora (mini giro sui premi)
+- **Input:** rendere presente, tangibile e caldo qualcosa senza forma, concentrando l'attenzione senza imporsi; intenzione da rubare sul piano comunicativo, non formale. Fonti: raccoglitori di premi. Filtro scelto da Davide: solo l'intenzione, niente confronto con le references.
+- **Partenza:** nessuna reference; elenchi dei premi più alti (D&AD Black Pencil, Red Dot Grand Prix Brands & Communication, One Show Best of Discipline 2026, iF Gold). Nessuna query testuale.
+- **Immagini:** 5 soluzioni in 3 gruppi (A–C): tipografia/interfaccia, sound identity, installazione di luce e suono, prodotto, oggetto/servizio.
+- **Portali:** usati D&AD e Red Dot; One Show raggiunto poi bloccato da Cloudflare (non aggirato); iF raggiunto senza progetti tenuti.
+- **Verifica a metà giro:** lotto di 5, la presentazione fa da verifica.
+- **Tenute e scarti:** da indicare.
+
+## 2026-12-12 — aprire — l'apertura passa a Davide
+- **Fatto:** su indicazione di Davide, la fase di apertura la gestisce Davide da solo; l'agente interviene solo se lui lo chiede esplicitamente (per esempio con `/esplora` o `/sparring`).
+- **Motivo:** dopo cinque giri di `/esplora`, i riferimenti di Davide restavano migliori di quelli trovati dall'agente.
+- **File toccati:** `docs/ruoli-e-ambienti.md` (ruolo dell'esploratore, ruoli per fase, autonomia, cosa resta di Davide, comando `/esplora`), `.claude/skills/visual-concept/SKILL.md` (Fase 1 — Aprire).
+- **Candidati ratchet:** nessuno.

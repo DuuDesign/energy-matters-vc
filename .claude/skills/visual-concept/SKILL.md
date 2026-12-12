@@ -15,7 +15,7 @@ Questa skill descrive come Davide arriva a un visual concept e come lo tiene in 
 
 ## Fase 1 — Aprire
 
-**Le mosse dell'apertura non sono una sequenza.** Davide parte spesso per immagini: due o tre immagini collegate per affinità gli fanno nascere un titolo, un concetto, un'intenzione. Il seme e le direzioni *emergono* dal processo, non si dichiarano prima. Ci si muove avanti e indietro tra immagini, affinità e intenzione. L'agente raccoglie e raggruppa; Davide nomina, descrive l'intenzione e decide la direzione. (Comando `/esplora`.)
+**Le mosse dell'apertura non sono una sequenza.** Davide parte spesso per immagini: due o tre immagini collegate per affinità gli fanno nascere un titolo, un concetto, un'intenzione. Il seme e le direzioni *emergono* dal processo, non si dichiarano prima. Ci si muove avanti e indietro tra immagini, affinità e intenzione. **La fase di apertura la gestisce Davide da solo: l'agente interviene solo se lui lo chiede esplicitamente** (per esempio con `/esplora` o `/sparring`); non propone giri, riferimenti o intenzioni di sua iniziativa. Quando interviene, raccoglie e raggruppa; Davide nomina, descrive l'intenzione e decide la direzione.
 
 1. **Divergi davvero.** Costruisci almeno tre moodboard molto diverse tra loro, non variazioni della stessa idea. Se esiste uno stile da far evolvere, si parte dalle due moodboard completamente nuove, a tabula rasa; la terza applica quanto appreso per potenziare lo stile esistente.
 2. **Scegli con il desiderio.** Si sceglie la direzione più accattivante e che coincide con ciò che si vuole comunicare. Il piacere di lavorarci è un criterio legittimo.
