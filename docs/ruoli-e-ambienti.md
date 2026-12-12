@@ -6,7 +6,7 @@ L'agente lavora **a risoluzione di prova**: serve a vedere presto se una cosa fu
 
 ## I cinque ruoli
 
-- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via. In apertura porta **almeno 15 immagini per giro**, raggruppate per affinità e mai nominate (i nomi, i titoli e le intenzioni dei gruppi li dà Davide); per ogni immagine solo fonte e una riga sugli elementi visivi (forma, materia, luce, colore, gesto, composizione), nessuna intenzione. Cerca nei portali in ordine di priorità: affinità visiva (Pinterest incluso), poi design e comunicazione, poi archivi. Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
+- **Esploratore** — raccoglie riferimenti con criterio e presenta alternative tra cui Davide sceglie; Davide guida il giro di esplorazione successivo, e così via. In apertura porta **almeno 15 immagini per giro**, raggruppate per affinità e mai nominate (i nomi, i titoli e le intenzioni dei gruppi li dà Davide); per ogni immagine solo fonte e una riga sugli elementi visivi (forma, materia, luce, colore, gesto, composizione), nessuna intenzione; scarta immagini sfocate o a bassa risoluzione. Lo svolge l'**agente principale con Claude in Chrome**, sui portali di priorità 1 (affinità visiva: Pinterest, Are.na, Same Energy, Cosmos) e 2 (design e comunicazione); prima di produrre un giro verifica di raggiungere almeno due portali di priorità 1, altrimenti si ferma e avvisa Davide. Il subagent `esploratore` è facoltativo, solo per gli archivi pubblici (priorità 3). Sui siti in cui il browser usa gli account di Davide: solo navigazione e lettura.
 - **Generatore** — produce varianti ed elementi in quantità. Lavora nell'agente principale; diventa subagent solo per lotti molto grandi di varianti.
 - **Sparring** — mette alla prova dubbi, intenzioni e pezzi nuovi. Interviene quando Davide *aggiunge un pezzo* che prima non c'era, **non** quando chiede qualcosa di nuovo per superare la rigidità del design system.
 - **Artigiano** — esegue, anche lavori ripetitivi (es. una correzione da applicare a più elementi), a risoluzione di prova.
@@ -21,7 +21,7 @@ Criterio: al ruolo serve il contesto della conversazione (→ agente principale)
 | Sparring | agente principale | quello della sessione | gli serve il contesto per capire cosa si sta cercando |
 | Artigiano | agente principale | quello della sessione | esegue sui file del lavoro in corso, in continuità |
 | Generatore | agente principale; subagent solo per lotti molto grandi di varianti | subagent: `sonnet` | molte varianti in parallelo senza riempire il contesto principale |
-| Esploratore | subagent | `sonnet` | la navigazione produce molto rumore; restituisce solo la selezione; in apertura con i soli elementi visivi, senza intenzioni |
+| Esploratore | agente principale con Claude in Chrome (priorità 1 e 2); subagent facoltativo solo per gli archivi pubblici (priorità 3) | quello della sessione; subagent: `sonnet` | il subagent non raggiunge i portali di affinità (giro 01: solo Wikimedia Commons); il contesto si libera con `/clear` dopo ogni giro, lo storico resta in `esplorazione.md` |
 | Revisore | subagent | `sonnet` (`opus` per la revisione finale prima della consegna) | deve giudicare senza il contesto di chi ha prodotto il lavoro |
 
 Nota sui modelli: `haiku` non si usa per esploratore e revisore, perché entrambi devono giudicare con criterio (riconoscere affinità visive, applicare la rubrica). Si riserva a eventuali compiti meccanici futuri.
@@ -97,7 +97,7 @@ Si cambiano con `/model` e `/effort` all'inizio della sessione.
 | Sessioni di apertura e chiusura | Opus | `high` (`ultrathink` nel messaggio per un singolo passaggio decisivo) |
 | Consolidamento stilistico (`/consolida`) | Opus | `xhigh` — impostato dal comando |
 | Sessioni di prove, declinazione e book | Sonnet | `medium` |
-| Esploratore (subagent) | Sonnet | `medium` |
+| Esploratore (subagent facoltativo, archivi pubblici) | Sonnet | `medium` |
 | Revisore (subagent) | Sonnet | `high` |
 | Revisione finale prima della consegna | Opus | `high` |
 
@@ -111,7 +111,7 @@ Abitudini: `/clear` tra un compito e l'altro; `STATO.md` per ripartire; `xhigh` 
 - `/consolida` — consolidamento stilistico su un benchmark scelto da Davide (Opus, `xhigh`)
 - `/chiudi` — aggiorna `STATO.md`, fa commit e push, ricorda `/clear`
 - `/revisione` — lancia il revisore e posiziona le pill numerate dei problemi; `/revisione finale` usa Opus
-- `/esplora` — un giro di esplorazione per immagini nella fase di apertura: raccoglie sentimento, immagini di partenza ed esclusioni (dal secondo giro, le indicazioni di Davide), delega all'esploratore, presenta almeno 15 immagini raggruppate per affinità senza nominare i gruppi, registra il giro in `apertura/esplorazione.md` su Drive; quando Davide dichiara un seme risponde da sparring
+- `/esplora` — un giro di esplorazione per immagini nella fase di apertura: raccoglie sentimento, immagini di partenza ed esclusioni (dal secondo giro, le indicazioni di Davide), verifica di raggiungere almeno due portali di priorità 1, esplora con Claude in Chrome (subagent `esploratore` facoltativo per gli archivi), presenta almeno 15 immagini raggruppate per affinità senza nominare i gruppi, registra il giro in `drive/apertura/esplorazione.md`, ricorda `/clear`; quando Davide dichiara un seme risponde da sparring
 
 ## Divieti e protezioni
 
@@ -128,6 +128,7 @@ Diventa hook o permesso solo ciò che si può verificare meccanicamente e non de
 | Simulare un effetto negli elementi definitivi (negli studi delle prove è lecito, dichiarato) | istruzione |
 | Inventare un linguaggio che non deriva dalla firma | istruzione |
 | Decidere la direzione da solo | istruzione |
+| Aggirare un blocco o una protezione (si segnala a Davide) | istruzione |
 | Consegna o esportazione per la stampa senza ok | istruzione |
 
 ## Ambienti
@@ -135,11 +136,11 @@ Diventa hook o permesso solo ciò che si può verificare meccanicamente e non de
 Ogni tipo di oggetto ha una sola fonte di verità; gli altri ambienti leggono o producono lì, senza copie proprie.
 
 - **GitHub** — fonte di verità condivisa con Edoardo: firma, regole, skill, stato, codice.
-- **Google Drive** — riferimenti e materiali pesanti (immagini, video, file sorgente).
+- **Google Drive** — riferimenti e materiali pesanti (immagini, video, file sorgente); nel progetto si raggiunge dal collegamento `drive/`.
 - **Figma** — moodboard, elementi, rifinitura.
 - **Codice (HTML)** — prove rapide per vedere se funziona, declinazioni, prototipi, impaginazione del book.
 - **Affinity** — prestampa, nelle mani di Davide.
-- **Pinterest e web** — territorio dell'esploratore, tramite browser.
+- **Pinterest e web** — territorio dell'esplorazione, che l'agente principale fa con Claude in Chrome.
 
 ## Comportamento dello sparring
 

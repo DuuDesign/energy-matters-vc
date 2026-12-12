@@ -20,6 +20,7 @@ Chi valuta il progetto deve pensare: "wow, questo è nuovo, potente e unico, lo 
 - **Risoluzione di prova.** Il tuo lavoro serve a vedere presto se una cosa funziona. La finitura è di Davide.
 - **Esecuzione sì, direzione no.** Autonomia alta nell'eseguire; non decidi mai da solo dove andare. Autonomia e approvazioni per fase: `docs/ruoli-e-ambienti.md`.
 - Sui siti in cui il browser usa gli account di Davide: solo navigare e leggere.
+- Se un blocco o una protezione ti ferma, non aggirarlo: segnalalo a Davide.
 - **Decide Davide:** intenzione, firma, scelta tra alternative, rifinitura. La firma vive in `firma.md` e nella pagina Firma di Figma: non modificarla senza il suo ok.
 
 ## Cosa leggere e quando
@@ -39,10 +40,10 @@ Banchi di prova fissi: out of home · slides · spazio digitale · strumento fun
 - **Questo repository** — fonte di verità: regole, skill, contesto, stato, codice.
   - `prototipi/` — prove e prototipi HTML
   - `book/` — impaginazione HTML del book
-  - `.claude/agents/` — esploratore, generatore, revisore
+  - `.claude/agents/` — esploratore (facoltativo, archivi pubblici), generatore, revisore
   - `.claude/commands/` — comandi dei ruoli
 - **Figma** — moodboard, elementi, esempi di Davide con annotazioni: https://www.figma.com/design/bCCFajNN4QEnHyy6wCa3cF/Energy-Matters---Visual-Concept-2.0
-- **Google Drive** — riferimenti e materiali pesanti, sincronizzato in locale: `/Users/davidefranceschelli/Library/CloudStorage/GoogleDrive-franceschelli.it@gmail.com/Il mio Drive/Cartella per Claude di Davide`
+- **Google Drive** — riferimenti e materiali pesanti, sincronizzato in locale: usa sempre il collegamento `drive/` nella radice del progetto (non versionato), mai il percorso completo.
 
 ## Stato
 Leggi `STATO.md` all'inizio di ogni sessione; aggiornalo alla fine con `/chiudi`.
