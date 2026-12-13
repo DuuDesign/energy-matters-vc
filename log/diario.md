@@ -68,3 +68,10 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
 - **Motivo:** dopo cinque giri di `/esplora`, i riferimenti di Davide restavano migliori di quelli trovati dall'agente.
 - **File toccati:** `docs/ruoli-e-ambienti.md` (ruolo dell'esploratore, ruoli per fase, autonomia, cosa resta di Davide, comando `/esplora`), `.claude/skills/visual-concept/SKILL.md` (Fase 1 — Aprire).
 - **Candidati ratchet:** nessuno.
+
+## 2026-12-13 — aprire — studio billboard OOH "L'energia è nelle tue mani" e revisione
+- **Fatto:** letta da Figma (get_metadata, download_assets, sola lettura) la foto a sinistra del frame References ("image 8", render di figura luminosa); costruito in HTML un manifesto verticale 120×175 con titolo "L'energia è nelle tue mani." e "mani" in corsivo corallo (`prototipi/billboard-mani/`, verificato nel browser). Lanciata `/revisione` con il subagent `revisore`: screenshot con Chrome headless, sei pill in `revisioni/billboard-mani-revisione-01.png`. Verdetto: non passa.
+- **Decisioni di Davide:** studio richiesto su sua indicazione esplicita; scelta di passare alla revisione. Direzione di REV 01 non ancora decisa.
+- **Correzioni di Davide:** nessuna.
+- **Limiti:** colore d'accento stimato a occhio dall'immagine (nessuna libreria per campionarlo); foto a bassa risoluzione (736×1308); coordinate delle pill del revisore approssimate, riposizionate a occhio; creato `.claude/launch.json` per l'anteprima (non committato); un comando di pulizia dei file è stato negato e non ritentato (resta `foto.png`, `raw2.png` inutilizzati).
+- **Candidati ratchet:** studi dalle references: dichiarare prima cosa mostra davvero l'immagine (qui la luce sta in testa e nel ventre, non nelle mani) e verificare che titolo e visual dicano la stessa cosa; contrasto di valore, non solo di tinta, per la parola in accento.

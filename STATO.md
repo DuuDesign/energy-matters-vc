@@ -1,6 +1,6 @@
 # Stato dei lavori
 
-**Aggiornato:** 2026-12-12
+**Aggiornato:** 2026-12-13
 
 **Fase corrente:** aprire
 
@@ -22,7 +22,7 @@ Tre direzioni emerse e moodboard composte (12–13 dic).
 
 ## Aperto
 *Riserve dello sparring; revisioni con pill ancora presenti.*
-- nessuno
+- Studio billboard OOH "L'energia è nelle tue mani" (`prototipi/billboard-mani/`), revisione: non passa. Pill in `revisioni/billboard-mani-revisione-01.png` (REV 01–06). REV 01 (il visual non mostra le mani, o cambia il titolo) è scelta di Davide; REV 02–03 veto su copiabile e ancoraggio; REV 04–06 contrasto di "mani", titolo a contatto con la figura, finitura tipografica.
 
 ## Calendario
 - Fase in corso: aprire, 12–13 dic (da `docs/piano.md`)

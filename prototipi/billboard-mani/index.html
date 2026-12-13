@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billboard OOH — L'energia è nelle tue mani (studio)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<style>
+  /* Studio di prova: foto di riferimento da Figma (References), non finita.
+     Accento = rosso-corallo del bagliore sulla testa della figura. */
+  :root {
+    --accento: #f4503a;
+    --inchiostro: #1a1636;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; background: #0e0c1c; }
+  body { display: grid; place-items: center; }
+
+  /* Manifesto verticale 120×175 cm (formato 6 fogli), scalato alla finestra */
+  .billboard {
+    container-type: inline-size;
+    aspect-ratio: 120 / 175;
+    height: min(100vh, calc(100vw * 175 / 120));
+    position: relative;
+    overflow: hidden;
+    background: #8b8fb2 url("sfondo.png") center 8% / cover no-repeat;
+  }
+
+  h1 {
+    position: absolute;
+    left: 7cqw; top: 6cqw;
+    font-family: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 15.5cqw;
+    line-height: .92;
+    letter-spacing: -.035em;
+    color: var(--inchiostro);
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--accento);
+    letter-spacing: -.045em;
+    padding-right: .04em; /* l'italico sporge: evita il taglio del punto */
+  }
+</style>
+</head>
+<body>
+  <main class="billboard">
+    <h1>L’energia<br>è nelle<br>tue <em>mani</em>.</h1>
+  </main>
+</body>
+</html>
