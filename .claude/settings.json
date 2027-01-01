@@ -1,7 +1,8 @@
 {
   "permissions": {
     "ask": [
-      "Edit(/firma.md)"
+      "Edit(/firma.md)",
+      "Write(/firma.md)"
     ],
     "deny": [
       "Bash(rm *)",
@@ -10,15 +11,6 @@
   },
   "hooks": {
     "PreToolUse": [
-      {
-        "matcher": "Read|Grep|Glob|Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"${CLAUDE_PROJECT_DIR}\"/.claude/hooks/blocca-contesto.py"
-          }
-        ]
-      },
       {
         "matcher": "Edit|MultiEdit|Write|Bash",
         "hooks": [

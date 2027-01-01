@@ -75,3 +75,10 @@ La traccia automatica delle chiamate è in `traccia.log` (non versionata).
 - **Correzioni di Davide:** nessuna.
 - **Limiti:** colore d'accento stimato a occhio dall'immagine (nessuna libreria per campionarlo); foto a bassa risoluzione (736×1308); coordinate delle pill del revisore approssimate, riposizionate a occhio; creato `.claude/launch.json` per l'anteprima (non committato); un comando di pulizia dei file è stato negato e non ritentato (resta `foto.png`, `raw2.png` inutilizzati).
 - **Candidati ratchet:** studi dalle references: dichiarare prima cosa mostra davvero l'immagine (qui la luce sta in testa e nel ventre, non nelle mani) e verificare che titolo e visual dicano la stessa cosa; contrasto di valore, non solo di tinta, per la parola in accento.
+
+## 2027-01-01 — migrazione al design system
+- **Fatto:** predisposto branch autonomo con contesto aggiornato post-sfere, mandato, ruoli, regole domestiche, repertorio di feedback, registro decisionale, reference, kit di contenuti reali, metodo e rubriche aggiornati; fase di esplorazione generalista archiviata.
+- **Decisioni:** ripartire dalla mood esistente, lavorare verso un design system operativo; nomenclatura, firma, form factor e art direction non decisi. Forma/interazione dettagliata sospese. Main preservato.
+- **Correzioni:** separata funzione del servizio da interfaccia; rimosso blocco di lettura del contesto tipico di "aprire"; chiusura sessione non causa più push automatico; log locale ridotto a soli nomi degli strumenti.
+- **Limiti:** integrazioni Figma/Drive non verificate dal computer di Davide; nessuna modifica alle moodboard; nessun asset finale né componente approvato. Contesto sintetizzato dalle decisioni disponibili e da verificare in caso di discrepanza con i Jam.
+- **Candidati ratchet:** nessuno promosso a firma; verificare la tenuta su stati operativi/materiali, non solo su poster hero.

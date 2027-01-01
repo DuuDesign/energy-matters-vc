@@ -1,0 +1,2 @@
+# Archivio
+Il branch main resta intatto al commit di partenza e contiene l'harness storico con tutti gli artefatti, gli agenti e i test originali. Le copie in visual-concept-2026-12 sono documenti sostituiti o disattivati, non istruzioni attive. Consultarle per ricostruire il metodo, non per riprendere la fase "aprire". I vecchi prototipi e revisioni sono mantenuti come testimonianze, non campioni canonici del nuovo sistema.

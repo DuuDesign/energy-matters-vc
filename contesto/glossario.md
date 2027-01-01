@@ -1,0 +1,13 @@
+# Glossario di lavoro (non naming approvato)
+- **Energy Matters**: nome della tesi; placeholder del servizio.
+- **Disponibilità energetica personale**: colloquialmente l'energia che posso utilizzare a condizioni vantaggiose oggi; tecnicamente diritto d'uso riconosciuto, non accumulo fisico individuale.
+- **Quota/share**: parte individuale attribuita; in UI default evitare unità non necessarie, ma consentire precisione in digitale.
+- **Allocare/destinare**: autorizzare il consumo di una destinazione a beneficiare della disponibilità; non spostare fisicamente elettroni. Revocare è l'inverso.
+- **Generale**: destinazioni autorizzate dell'ambiente. **Selettiva**: specifiche destinazioni. **Sommatoria**: più destinazioni sullo stesso diritto. **Riservata/esclusiva**: una sola, reversibile.
+- **Cedere/ricevere**: trasferire diritto tra membri dello stesso account.
+- **Produzione**: energia generata; **surplus**: eccedenza dopo autoconsumo; **acquisizione**: quantità contabilizzata dal servizio; **valorizzazione**: ritorno riconosciuto da tale acquisizione/uso.
+- **Allocabile/controllabile**: compatibilità energetica e interattiva distinte.
+- **Interfaccia di consumo / di produzione / digitale**: nomi funzionali, non marca.
+- **Entità/presenza**: personificazione operativa della risorsa, forma/nome aperti.
+- **Numerese**, **Future Energy**: denominazioni provvisorie, non nomenclatura commerciale.
+- **kWh** misura energia; **kW** potenza; **kWp** potenza nominale FV. Non confonderle. Copertura dei consumi e risparmio economico hanno denominatori differenti.

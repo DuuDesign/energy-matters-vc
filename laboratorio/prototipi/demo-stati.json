@@ -1,0 +1,77 @@
+{
+  "note": "Dati sintetici per prove; non regole di soglia, non dati utenti, non valori o colori approvati.",
+  "availability": {
+    "unit": "example fraction",
+    "states": [
+      {
+        "id": "rinnovo",
+        "fraction": 1,
+        "using": false
+      },
+      {
+        "id": "abbondante",
+        "fraction": 0.78,
+        "using": false
+      },
+      {
+        "id": "in-uso",
+        "fraction": 0.55,
+        "using": true
+      },
+      {
+        "id": "quasi-esaurita",
+        "fraction": 0.12,
+        "using": true
+      },
+      {
+        "id": "esaurita",
+        "fraction": 0,
+        "using": false
+      }
+    ]
+  },
+  "destination": {
+    "states": [
+      {
+        "id": "non-allocata",
+        "allocated": false,
+        "controllable": true,
+        "active": false
+      },
+      {
+        "id": "allocata-spenta",
+        "allocated": true,
+        "controllable": true,
+        "active": false
+      },
+      {
+        "id": "allocata-accesa",
+        "allocated": true,
+        "controllable": true,
+        "active": true
+      },
+      {
+        "id": "allocabile-non-controllabile",
+        "allocated": true,
+        "controllable": false,
+        "active": true
+      }
+    ]
+  },
+  "deviceErrors": [
+    "batteria-device-scarica",
+    "connessione-persa",
+    "errore-generico"
+  ],
+  "production": [
+    "inizio",
+    "crescita",
+    "calo",
+    "regolare",
+    "valorizzata"
+  ],
+  "prosumer": [
+    "consumo-allocato",
+    "autoconsumo-attribuito"
+  ]
+}

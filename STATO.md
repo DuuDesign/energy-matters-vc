@@ -1,33 +1,29 @@
 # Stato dei lavori
+**Aggiornato:** 2027-01-01
+**Fase corrente:** prove-design-system
 
-**Aggiornato:** 2026-12-13
-
-**Fase corrente:** aprire
-
-## Obiettivo della fase
-Tre direzioni emerse e moodboard composte (12–13 dic).
+## Obiettivo
+Passare da Comfort energetico e reference a un linguaggio visivo, esperienziale e verbale operativo, da validare su contenuti effettivi.
 
 ## Avanzamento
-*In apertura: giri fatti (con l'ultima sezione Figma), direzioni emerse (con il seme nelle parole di Davide), moodboard composte. Questa sezione cambia con la fase.*
-- Giri fatti: nessuno
-- Direzioni emerse: nessuna
-- Moodboard composte: nessuna
+- Contesto post-sfere consolidato; esplorazione risorsa personale e regole domestiche integrate nei documenti attivi.
+- Mood esistente da leggere in Figma; kit di prove predisposto.
+- Firma, naming, palette/font definitivi, entità e componenti non approvati.
+- Interazioni dettagliate, form factor, prototipazione fisica e architettura informativa finale sospesi in parallelo.
 
-## Documenti chiusi, pronti per il book
-*Elenco, con dove si trovano.*
-- nessuno
-
-## Decisioni vigenti di Davide
-- nessuna
+## Decisioni vigenti
+- Focus servizio domestico aggiuntivo; consumo, produzione, prosumer; strumenti fisici e digitale complementari.
+- Disponibilità = diritto d'uso; non batteria nell'interfaccia. Allocazione funzionale conferisce agency.
+- Linguaggio fisico senza schermo, luce e aptica; niente dashboard miniaturizzata o colpevolizzazione.
+- Design system variegato e funzionale, non solo branded app.
+- Davide/Edoardo approvano le scelte; regole validate in contesto/decisioni-e-questioni-aperte.md.
 
 ## Aperto
-*Riserve dello sparring; revisioni con pill ancora presenti.*
-- Studio billboard OOH "L'energia è nelle tue mani" (`prototipi/billboard-mani/`), revisione: non passa. Pill in `revisioni/billboard-mani-revisione-01.png` (REV 01–06). REV 01 (il visual non mostra le mani, o cambia il titolo) è scelta di Davide; REV 02–03 veto su copiabile e ancoraggio; REV 04–06 contrasto di "mani", titolo a contatto con la figura, finitura tipografica.
-
-## Calendario
-- Fase in corso: aprire, 12–13 dic (da `docs/piano.md`)
-- Prossima consegna delle 19:30: da indicare (cosa, di chi)
+- Naming servizio e artefatti, firma, ruolo ed estetica dell'entità, palette e tipografia.
+- Reference di precisione industriale da integrare; bilanciare calore, agency, maturità.
+- Verificare MCP Figma/Drive e accesso ai nodi reali sul computer di Davide.
 
 ## Prossimo passo
-*Al massimo tre voci.*
-1. Primo giro di esplorazione (`/esplora`)
+1. Aprire mood e reference; selezionare con Davide gli elementi canonici e annotare perché funzionano.
+2. Scegliere 2–3 banchi di prova e produrre alternative realmente diverse.
+3. Consolidare le prime regole e testarle su un registro distinto; aggiornare firma solo dopo approvazione.
